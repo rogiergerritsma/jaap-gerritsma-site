@@ -186,7 +186,7 @@ def comments_html(cs):
 
 
 # ---------- boeken-kaartjes ----------
-OMSLAG = {'sluitsteen': '/assets/omslag-sluitsteen.jpg', 'klabbertoet': None}
+OMSLAG = {'sluitsteen': '/assets/omslag-sluitsteen.jpg', 'klabbertoet': '/assets/omslag-klabbertoet.jpg'}
 
 
 def boek_kaart(slug, titel, jaar, soort):
