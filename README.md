@@ -16,3 +16,9 @@ Alleen nodig als de inhoud verandert. Zet de WordPress-export in `src/export.xml
     python3 build.py src/export.xml docs
 
 De export en uploads staan bewust niet in deze repo (zie `.gitignore`).
+
+## Tijdlijn en reiskaart (Ontstemde liefde)
+
+`build.py` zet `ontstemde_liefde_sectie.html` in de pagina `/ontstemde-liefde/`. Dat bestand wordt gemaakt door
+`kaart_src/gen.mjs` uit `kaart_src/sectie.html` (tijdlijn) en `kaart_src/haltes.json` (haltes). Opmaak en script staan in
+`assets/tijdlijn.css` en `assets/tijdlijn.js`. Kustlijn: Natural Earth (publiek domein).

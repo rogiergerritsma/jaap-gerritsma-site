@@ -286,6 +286,15 @@ for i, p in enumerate(posts):
 {nav}'''
     write(p['path'], layout(p['title'], doc, p['path'], excerpt(p['body'], 25)))
 
+def met_tijdlijn(page):
+    """Zet tijdlijn en reiskaart (ontstemde_liefde_sectie.html) voor de lezersreacties."""
+    sectie = (HERE / 'ontstemde_liefde_sectie.html').read_text(encoding='utf-8')
+    page = page.replace('<blockquote>', '</article>\n' + sectie + '\n<article class="tekst">\n<h2>Lezers over het boek</h2>\n<blockquote>', 1)
+    page = page.replace('<link rel="stylesheet" href="/assets/site.css">',
+                        '<link rel="stylesheet" href="/assets/site.css">\n<link rel="stylesheet" href="/assets/tijdlijn.css">', 1)
+    return page.replace('</body>', '<script src="/assets/tijdlijn.js"></script>\n</body>', 1)
+
+
 # ---------- pagina's ----------
 for slug, p in pages.items():
     doc = f'''<article class="tekst">
@@ -293,7 +302,10 @@ for slug, p in pages.items():
 {p["body"]}
 </article>
 {comments_html(p["comments"])}'''
-    write(p['path'], layout(p['title'], doc, p['path'], excerpt(p['body'], 25)))
+    page = layout(p['title'], doc, p['path'], excerpt(p['body'], 25))
+    if slug == 'ontstemde-liefde':
+        page = met_tijdlijn(page)
+    write(p['path'], page)
 
 # ---------- e-book PBL ----------
 exec((HERE / 'pbl_section.py').read_text(encoding='utf-8'))

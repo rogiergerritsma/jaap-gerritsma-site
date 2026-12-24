@@ -1,0 +1,61 @@
+/* tijdlijn en reiskaart bij Ontstemde liefde */
+.ontstaan, .reis { max-width: var(--breed); margin: 5rem auto 0; clear: both; }
+.ontstaan-titel { max-width: var(--maat); margin: 0 auto 2.5rem; }
+.ontstaan-titel h2 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); line-height: 1.1; font-weight: 450; letter-spacing: -.01em; margin: 0 0 .5rem; text-wrap: balance; }
+.ontstaan-titel p { margin: 0; color: var(--inkt-zacht); font-style: italic; }
+.tijdlijn { list-style: none; margin: 0 auto; padding: 0; max-width: 44rem; }
+.tijdlijn li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 3.5rem; position: relative; padding-bottom: 2.3rem; }
+.tijdlijn li::before { content: ""; position: absolute; left: 10.75rem; top: .8rem; bottom: -.8rem; border-left: 1px solid var(--groen); }
+.tijdlijn li:last-child::before { display: none; }
+.tijdlijn li::after { content: ""; position: absolute; left: calc(10.75rem - 5px); top: .55rem; width: 11px; height: 11px; border-radius: 50%; background: var(--papier); border: 1.5px solid var(--groen); }
+.tijdlijn .groot::after { background: var(--groen); width: 17px; height: 17px; left: calc(10.75rem - 8px); top: .4rem; }
+.tijdlijn .sprong::before { border-left-style: dashed; }
+.tijdlijn .sprong::after { display: none; }
+.tijdlijn .sprong { padding: 1.6rem 0 3.6rem; }
+.tijdlijn .sprong p { font-style: italic; }
+.wanneer { text-align: right; color: var(--inkt-zacht); }
+.groot .wanneer { color: var(--inkt); font-size: 1.35rem; line-height: 1.45; }
+.tijdlijn h3 { margin: 0 0 .2rem; font-size: 1.3rem; font-weight: 550; line-height: 1.45; }
+.tijdlijn p { margin: 0; color: var(--inkt-zacht); }
+.reis-binnen { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.reis-kaart { position: sticky; top: 6rem; }
+.kaart { display: block; width: 100%; height: auto; max-height: calc(100vh - 11rem); background: #DCE3DD; }
+.kaart .land { fill: var(--papier); stroke: #A9B5AB; stroke-width: 1; }
+.kaart .water { fill: #6A7C70; font-size: 17px; font-style: italic; text-anchor: middle; }
+.traject { fill: none; stroke: var(--groen); stroke-width: 2.5; stroke-linecap: round; transition: opacity .3s; }
+.traject.boot { stroke-dasharray: 2 6; }
+.punt { cursor: pointer; text-decoration: none; }
+.raak { fill: transparent; }
+.stip { fill: var(--groen); stroke: var(--papier); stroke-width: 2; transition: fill .2s; }
+.cijfer { fill: var(--papier); font: 500 11px "IBM Plex Mono", monospace; text-anchor: middle; }
+.naam { fill: var(--inkt); font-size: 17px; paint-order: stroke; stroke: var(--papier); stroke-width: 4px; stroke-linejoin: round; }
+.punt:hover .stip, .punt:focus-visible .stip, .punt.aan .stip { fill: var(--inkt); }
+.punt:focus { outline: none; }
+.punt:focus-visible .raak { stroke: var(--inkt); stroke-width: 2; }
+.kaart.kiest .traject { opacity: .2; }
+.kaart.kiest .traject.gedaan { opacity: 1; }
+.mini .vlak { fill: #DCE3DD; stroke: #A9B5AB; }
+.mini .kader { fill: none; stroke: var(--groen-donker); stroke-width: 1.5; }
+.reis-uitleg { margin: .6rem 0 0; font-size: .95rem; color: var(--inkt-zacht); }
+.haltes { list-style: none; margin: 0; padding: 0; }
+.haltes li { border-bottom: 1px solid var(--lijn); padding: .85rem .8rem 1rem; scroll-margin-top: 7rem; }
+.haltes a { display: flex; align-items: baseline; gap: .8rem; color: var(--inkt); text-decoration: none; min-height: 2.2rem; }
+.haltes a:hover .halte-naam { color: var(--groen); }
+.nr { font: 500 .8rem "IBM Plex Mono", monospace; color: var(--groen); width: 1.3rem; flex: none; }
+.halte-naam { font-size: 1.25rem; line-height: 1.4; }
+.haltes p { margin: 0 0 0 2.1rem; color: var(--inkt-zacht); font-size: 1.05rem; line-height: 1.5; }
+.haltes li.aan, .haltes li:target { background: var(--papier-diep); }
+@media (max-width: 760px) {
+  .tijdlijn li { grid-template-columns: minmax(0, 1fr); padding: 0 0 2rem 2rem; }
+  .tijdlijn li::before { left: 8px; }
+  .tijdlijn li::after { left: 3px; }
+  .tijdlijn .groot::after { left: 0; }
+  .tijdlijn .sprong { padding: .6rem 0 2.6rem 2rem; }
+  .wanneer { text-align: left; }
+  .reis-binnen { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .reis-kaart { position: static; }
+  .kaart { max-height: none; }
+  .naam { font-size: 21px; stroke-width: 5px; }
+  .cijfer { font-size: 13px; } .stip { r: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { .traject, .stip { transition: none; } }

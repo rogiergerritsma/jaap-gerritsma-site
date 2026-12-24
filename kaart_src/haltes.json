@@ -1,0 +1,310 @@
+[
+ {
+  "naam": "Ngatimoti",
+  "ll": [
+   172.88,
+   -41.19
+  ],
+  "l": [
+   -12,
+   24,
+   "end"
+  ],
+  "t": "Harm en zijn zonen logeren bij Maurice, een oude studievriend die meubels en trommels maakt. De jongens slapen in een beschilderde kamer van karton."
+ },
+ {
+  "naam": "Nelson",
+  "ll": [
+   173.284,
+   -41.271
+  ],
+  "via": [
+   [
+    173.03,
+    -41.13
+   ]
+  ],
+  "t": "Wolf en Fries springen uit een vliegtuig. Harm blijft in het gras achter en maakt foto’s.",
+  "l": [
+   16,
+   32,
+   "start"
+  ]
+ },
+ {
+  "naam": "Totaranui",
+  "ll": [
+   173.0,
+   -40.82
+  ],
+  "via": [
+   [
+    173.02,
+    -41.12
+   ],
+   [
+    172.82,
+    -40.92
+   ]
+  ],
+  "l": [
+   15,
+   3,
+   "start"
+  ],
+  "t": "Een lange wandeling langs Golden Bay. Eén boot is weg, en Harm stapt alleen op de volgende."
+ },
+ {
+  "naam": "Murchison",
+  "ll": [
+   172.33,
+   -41.8
+  ],
+  "via": [
+   [
+    172.98,
+    -41.02
+   ],
+   [
+    172.99,
+    -41.15
+   ],
+   [
+    172.75,
+    -41.42
+   ],
+   [
+    172.55,
+    -41.7
+   ]
+  ],
+  "l": [
+   14,
+   18,
+   "start"
+  ],
+  "t": "Een hangbrug over de Buller. De jongens springen van de rotsen in ijskoud water, Harm waagt zich in een poeltje."
+ },
+ {
+  "naam": "Cape Foulwind",
+  "ll": [
+   171.47,
+   -41.745
+  ],
+  "via": [
+   [
+    171.95,
+    -41.86
+   ]
+  ],
+  "l": [
+   -8,
+   -17,
+   "middle"
+  ],
+  "t": "Pelsrobben op de rotsen. Fries pulkt de sticker van de appel van zijn vader."
+ },
+ {
+  "naam": "Karamea",
+  "ll": [
+   172.11,
+   -41.25
+  ],
+  "via": [
+   [
+    171.62,
+    -41.72
+   ],
+   [
+    172.02,
+    -41.45
+   ]
+  ],
+  "l": [
+   -15,
+   4,
+   "end"
+  ],
+  "t": "Reeën achter het motel en een lang gesprek bij de wijn. De volgende dag zwemmen ze bij de Oparara Arch in water met de kleur van thee."
+ },
+ {
+  "naam": "Greymouth",
+  "ll": [
+   171.2,
+   -42.45
+  ],
+  "via": [
+   [
+    172.0,
+    -41.48
+   ],
+   [
+    171.64,
+    -41.78
+   ],
+   [
+    171.36,
+    -42.1
+   ]
+  ],
+  "l": [
+   17,
+   14,
+   "start"
+  ],
+  "t": "Een brug die auto’s delen met de trein, en een warenhuis waar je alles kunt kopen."
+ },
+ {
+  "naam": "Hokitika",
+  "ll": [
+   170.967,
+   -42.717
+  ],
+  "l": [
+   -2,
+   28,
+   "middle"
+  ],
+  "t": "Een motelbaas die niet ophoudt met praten. En zandvliegen."
+ },
+ {
+  "naam": "Hanmer Springs",
+  "ll": [
+   172.83,
+   -42.52
+  ],
+  "via": [
+   [
+    171.24,
+    -42.47
+   ],
+   [
+    171.86,
+    -42.12
+   ],
+   [
+    172.4,
+    -42.38
+   ]
+  ],
+  "l": [
+   0,
+   28,
+   "middle"
+  ],
+  "t": "Bungeejumpen van de brug, warme baden, en een motelhoudster die leeft voor de opera."
+ },
+ {
+  "naam": "Kaikoura",
+  "ll": [
+   173.68,
+   -42.4
+  ],
+  "l": [
+   0,
+   28,
+   "middle"
+  ],
+  "t": "Een walvisstaart, kreeft en te veel wijn. Onder de Melkweg zingt Wolf een lied voor zijn broer."
+ },
+ {
+  "naam": "Picton",
+  "ll": [
+   174.008,
+   -41.291
+  ],
+  "via": [
+   [
+    174.02,
+    -41.95
+   ],
+   [
+    173.95,
+    -41.52
+   ]
+  ],
+  "l": [
+   13,
+   18,
+   "start"
+  ],
+  "t": "Een dag om niets te doen. Harm bezoekt een klein museum over de walvisvaart."
+ },
+ {
+  "naam": "Wellington",
+  "ll": [
+   174.776,
+   -41.287
+  ],
+  "boot": 1,
+  "via": [
+   [
+    174.2,
+    -41.2
+   ],
+   [
+    174.42,
+    -41.24
+   ],
+   [
+    174.72,
+    -41.42
+   ]
+  ],
+  "l": [
+   24,
+   -18,
+   "end"
+  ],
+  "t": "De overtocht naar het Noordereiland. In een oude houten kerk wordt het eindelijk stil in Harms hoofd."
+ },
+ {
+  "naam": "Havelock",
+  "ll": [
+   173.77,
+   -41.28
+  ],
+  "boot": 1,
+  "via": [
+   [
+    174.72,
+    -41.38
+   ],
+   [
+    174.42,
+    -41.2
+   ],
+   [
+    174.2,
+    -41.16
+   ],
+   [
+    174.0,
+    -41.26
+   ]
+  ],
+  "l": [
+   -3,
+   -17,
+   "middle"
+  ],
+  "t": "Een leeg havenplaatsje in de regen, wereldhoofdstad van de groene mossel."
+ },
+ {
+  "naam": "Terug in Nelson",
+  "ll": [
+   173.284,
+   -41.271
+  ],
+  "mx": -3,
+  "my": 26,
+  "geen": 1,
+  "via": [
+   [
+    173.55,
+    -41.24
+   ]
+  ],
+  "t": "Maurice staat met zijn trommels op de markt. Dan gaat er een telefoon."
+ }
+]
