@@ -295,10 +295,16 @@ def met_tijdlijn(page):
     return page.replace('</body>', '<script src="/assets/tijdlijn.js"></script>\n</body>', 1)
 
 
+L1_RADIO = 'https://www.l1.nl/kijk/2385412/jaap-gerritsma-over-zijn-boek-ontstemde-liefde-op-l1-radio'
+L1_TEKST = f'''<p><a href="{L1_RADIO}" target="_blank" rel="noopener">Luister "Jaap Gerritsma over zijn boek 'Ontstemde liefde' op L1 Radio"</a> (3 juni 2015)</p>
+
+<p>Op 11 juni 2015 was Jaap te gast in <a href="https://www.l1.nl/kijk/2386145/avondgasten-over-schizofrenie" target="_blank" rel="noopener">AvondGasten op L1 TV</a>, in een gesprek over schizofrenie. De video staat niet meer op die pagina.</p>'''
+
+
 def zonder_l1_links(body):
-    """De uitzendingen staan niet meer op l1.nl (gecontroleerd 24-12-2026): links weg, tekst blijft."""
+    """Oude l1.nl-links zijn dood (24-12-2026). Radio-item staat op een nieuw adres, de tv-video niet meer."""
     body = re.sub(r'<p><a href="http://www\.l1\.nl/video/[^>]*>.*?</a></p>',
-                  '<p>Jaap vertelde over het boek op L1 TV en L1 Radio. Deze uitzendingen staan niet meer online.</p>', body, flags=re.S)
+                  lambda m: L1_TEKST, body, flags=re.S)
     body = re.sub(r'<p><a href="http://www\.l1\.nl/nieuws/288352[^>]*>.*?</a></p>\s*', '', body, flags=re.S)
     return re.sub(r'<a href="http://www\.l1\.nl/[^>]*>(.*?)</a>', r'\1', body, flags=re.S)
 
