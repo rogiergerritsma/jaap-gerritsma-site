@@ -295,8 +295,18 @@ def met_tijdlijn(page):
     return page.replace('</body>', '<script src="/assets/tijdlijn.js"></script>\n</body>', 1)
 
 
+def zonder_l1_links(body):
+    """De uitzendingen staan niet meer op l1.nl (gecontroleerd 24-12-2026): links weg, tekst blijft."""
+    body = re.sub(r'<p><a href="http://www\.l1\.nl/video/[^>]*>.*?</a></p>',
+                  '<p>Jaap vertelde over het boek op L1 TV en L1 Radio. Deze uitzendingen staan niet meer online.</p>', body, flags=re.S)
+    body = re.sub(r'<p><a href="http://www\.l1\.nl/nieuws/288352[^>]*>.*?</a></p>\s*', '', body, flags=re.S)
+    return re.sub(r'<a href="http://www\.l1\.nl/[^>]*>(.*?)</a>', r'\1', body, flags=re.S)
+
+
 # ---------- pagina's ----------
 for slug, p in pages.items():
+    if slug == 'in-de-media':
+        p['body'] = zonder_l1_links(p['body'])
     doc = f'''<article class="tekst">
 <header class="titel"><h1>{html.escape(p["title"])}</h1></header>
 {p["body"]}
