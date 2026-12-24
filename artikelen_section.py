@@ -1,4 +1,4 @@
-# Drie artikelen van Jaap in Medisch Contact (1984-1986), elk als leesbare pagina onder /wetenschap/ (BG-77).
+# Artikelen van Jaap in Medisch Contact (1984-1990), elk als leesbare pagina onder /wetenschap/ (BG-77).
 # Bron: artikelen_src/<slug>.txt, OCR van de MC-pdf's, met de hand nagekeken. Opmaak:
 #   "> " inleiding, "## " / "### " kop, ">> " citaat, [[box titel]]...[[/box]] kader,
 #   [[fig bestand | onderschrift]] figuur, [[html]]...[[/html]] tabel, "## Literatuur" gevolgd door "1. ..." regels.
@@ -10,6 +10,8 @@ ARTIKELEN = [
          auteurs='Dr. J.G.M. Gerritsma', bron='Medisch Contact nr. 19, 10 mei 1985, blz. 580', jaar='1985'),
     dict(slug='studenten-en-computers', titel='Studenten en computers',
          auteurs='J.G.M. Gerritsma en Mw. M. Kuilboer', bron='Medisch Contact nr. 13, 28 maart 1986, blz. 396', jaar='1986'),
+    dict(slug='attitude', titel='Attitude, is dat aan te leren?', ondertitel='Attitude- en persoonlijkheidsvorming in de medische opleiding',
+         auteurs='V. Batenburg en J.G.M. Gerritsma', bron='Medisch Contact nr. 35, 31 augustus 1990, blz. 1016', jaar='1990'),
 ]
 artikel_paths = []
 
@@ -37,7 +39,9 @@ def artikel_html(tekst):
                 continue
         sluit = b.endswith('[[/box]]')
         b = b.replace('[[/box]]', '').strip()
-        if b.startswith('> '):
+        if b.startswith('[[noot]]'):
+            out.append(f'<p class="voetnoot">{b[8:]}</p>')
+        elif b.startswith('> '):
             out.append(f'<p class="lead">{b[2:]}</p>')
         elif b.startswith('>> '):
             out.append(f'<blockquote><p>{b[3:]}</p></blockquote>')
@@ -71,7 +75,7 @@ def artikel_pagina(a, i):
     nav += '</nav>'
     doc = f'''<article class="tekst artikel">
 <header class="titel"><p class="label">Artikel · {a["jaar"]}</p>
-<h1>{html.escape(a["titel"])}</h1>
+<h1>{html.escape(a["titel"])}</h1>{f'<p class="ondertitel">{html.escape(a["ondertitel"])}</p>' if a.get("ondertitel") else ''}
 <p class="bron">{html.escape(a["auteurs"])} · {html.escape(a["bron"])}</p></header>
 {artikel_html(tekst)}
 <p class="noot">Overgenomen uit Medisch Contact. De tekst is ingelezen uit het archief van het blad; opmaak en afbeeldingen kunnen afwijken van het origineel.</p>
@@ -82,7 +86,7 @@ def artikel_pagina(a, i):
     artikel_paths.append(path)
 
 
-ARTIKELEN_LIJST = ('<h2>Artikelen in Medisch Contact</h2>\n<p>Drie van zijn artikelen uit de jaren tachtig zijn hier te lezen.</p>\n'
+ARTIKELEN_LIJST = ('<h2>Artikelen in Medisch Contact</h2>\n<p>Vier van zijn artikelen uit de jaren 1984–1990 zijn hier te lezen.</p>\n'
                    '<ul class="lijst columns-lijst">' + ''.join(
                        f'<li><a href="/wetenschap/{a["slug"]}/"><span class="label">{a["bron"].replace("Medisch Contact ", "MC ")}</span>'
                        f'<span class="lijst-titel">{html.escape(a["titel"])}</span></a></li>' for a in ARTIKELEN) + '</ul>')

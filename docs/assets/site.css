@@ -313,3 +313,4 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .artikel .noot { font-size: .85rem; color: var(--inkt-zacht); border-top: 1px solid var(--lijn); padding-top: 1rem; margin-top: 2.5rem; }
 .tekst sup { line-height: 0; font-size: .68em; }
 .artikel .kader p { margin: 0 0 .55em; }
+.artikel .voetnoot { font-size: .88rem; color: var(--inkt-zacht); margin: .4rem 0; }
