@@ -1,0 +1,25 @@
+/* reiskaart bij Bittere maretak, aanvulling op tijdlijn.css */
+.beeld { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 4rem 0 0; background: var(--groen-donker); color: var(--papier); align-items: center; }
+.beeld img { display: block; width: 100%; height: 100%; max-height: 34rem; object-fit: cover; }
+.beeld figcaption { padding: 2rem 2.5rem; }
+.beeld h2 { font-size: 1.9rem; line-height: 1.15; font-weight: 450; margin: 0 0 .8rem; }
+.beeld p { margin: 0 0 1rem; } .beeld p:last-child { margin: 0; font-size: 1.35rem; font-style: italic; }
+.kaart { background: var(--papier); max-height: calc(100vh - 12rem); }
+.zee { fill: #DCE3DD; } .buren { fill: #EBE7DD; stroke: #CFC9BC; } .veld { fill: #E6EAE1; }
+.kaart .kader { fill: rgba(70,96,79,.14); stroke: var(--groen-donker); stroke-width: 1.5; }
+.zoom { fill: var(--groen); opacity: .1; }
+.landnaam { fill: #8C9A8F; font-size: 24px; font-style: italic; text-anchor: middle; }
+.schaal path { fill: none; stroke: var(--inkt-zacht); stroke-width: 1.5; } .schaal text { font-size: 14px; fill: var(--inkt-zacht); }
+.punt.roman .stip { fill: var(--papier); stroke: var(--groen); } .punt.roman .cijfer { fill: var(--groen-donker); }
+.punt.roman:hover .stip, .punt.roman:focus-visible .stip, .punt.roman.aan .stip { fill: var(--inkt); stroke: var(--papier); }
+.punt.roman:hover .cijfer, .punt.roman:focus-visible .cijfer, .punt.roman.aan .cijfer { fill: var(--papier); }
+.sleutel { display: inline-block; width: .85em; height: .85em; border-radius: 50%; border: 2px solid var(--groen); margin: 0 .4em 0 0; vertical-align: -.08em; }
+.sleutel.vol { background: var(--groen); } .sleutel:not(.vol) { margin-left: 1em; }
+.reis-uitleg + .reis-uitleg { margin-top: .1rem; }
+.echt { margin: .7rem 0 .2rem 2.1rem; padding: .7rem 1rem .8rem; background: #E1E8DF; }
+.echt h4 { margin: 0 0 .15rem; font-size: 1.05rem; font-weight: 550; color: var(--groen-donker); }
+.haltes .echt p { margin: 0; color: var(--inkt); }
+@media (max-width: 760px) {
+  .beeld { grid-template-columns: minmax(0, 1fr); margin-inline: -1.25rem; } .beeld img { height: auto; max-height: none; } .beeld figcaption { padding: 1.5rem 1.25rem 1.8rem; }
+  .kaart { max-height: none; } .kaart .naam { font-size: 20px; } .schaal text { font-size: 18px; }
+}

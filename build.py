@@ -295,6 +295,15 @@ def met_tijdlijn(page):
     return page.replace('</body>', '<script src="/assets/tijdlijn.js"></script>\n</body>', 1)
 
 
+def met_maretak(page):
+    """Zet tijdlijn, foto en reiskaart (bittere_maretak_sectie.html) voor de lezersreacties."""
+    sectie = (HERE / 'bittere_maretak_sectie.html').read_text(encoding='utf-8')
+    page = page.replace('<section class="reacties">', sectie + '<section class="reacties">', 1)
+    css = '<link rel="stylesheet" href="/assets/site.css">'
+    page = page.replace(css, css + ''.join(f'\n<link rel="stylesheet" href="/assets/{n}.css">' for n in ('tijdlijn', 'maretak')), 1)
+    return page.replace('</body>', '<script src="/assets/tijdlijn.js"></script>\n</body>', 1)
+
+
 L1_RADIO = 'https://www.l1.nl/kijk/2385412/jaap-gerritsma-over-zijn-boek-ontstemde-liefde-op-l1-radio'
 L1_TEKST = f'''<p><a href="{L1_RADIO}" target="_blank" rel="noopener">Luister "Jaap Gerritsma over zijn boek 'Ontstemde liefde' op L1 Radio"</a> (3 juni 2015)</p>
 
@@ -321,6 +330,8 @@ for slug, p in pages.items():
     page = layout(p['title'], doc, p['path'], excerpt(p['body'], 25))
     if slug == 'ontstemde-liefde':
         page = met_tijdlijn(page)
+    if slug == 'bittere-maretak':
+        page = met_maretak(page)
     write(p['path'], page)
 
 # ---------- e-book PBL ----------
