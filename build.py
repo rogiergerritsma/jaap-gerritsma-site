@@ -25,7 +25,7 @@ MAANDEN = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli',
 SKIP_POSTS = {'welkom-bij-het-blog'}          # standaard WordPress-welkomstbericht
 SKIP_PAGES = {'privacybeleid-2', 'blog'}      # geen tracking meer; blog wordt gegenereerd
 
-NAV = [('/', 'Over Jaap'), ('/boeken/', 'Boeken'), ('/blog/', 'Blog'),
+NAV = [('/', 'Over Jaap'), ('/boeken/', 'Boeken'), ('/verhalen/', 'Verhalen'),
        ('/columns/', 'Columns'), ('/in-de-media/', 'In de media'),
        ('/wetenschap/', 'Wetenschap')]
 
@@ -99,10 +99,58 @@ def first_img(body):
     return m.group(1) if m else None
 
 
+# ---------- kruimelpad (BG-78) ----------
+# Elke pagina hoort bij een van de zes menukopjes. kruimels() geeft de bovenliggende pagina's,
+# van menukopje naar beneden; de huidige pagina komt er in layout() achter.
+def kruimels(path):
+    boek = {f'/{b[0]}/': b[1] for b in BOEKEN}
+    if path in ('/', '/404/') or path in [h for h, _ in NAV]:
+        return []
+    if path in boek:
+        return [('/boeken/', 'Boeken')]
+    if path.startswith('/opa-vertelt/'):
+        return [('/boeken/', 'Boeken'), ('/opa-vertelt/', 'Opa vertelt')]
+    if path in ('/blog/', '/sprookjes/'):
+        return [('/verhalen/', 'Verhalen')]
+    if re.match(r'/\d{4}/', path):
+        return [('/verhalen/', 'Verhalen'), ('/blog/', 'Blog')]
+    if path.startswith('/columns/'):
+        reeks = next((r for r in REEKSEN if path.startswith(f'/columns/{r["slug"]}/')), None)
+        return [('/columns/', 'Columns')] + ([(f'/columns/#{reeks["slug"]}', reeks['titel'])] if reeks else [])
+    if path == '/pbl/':
+        return [('/wetenschap/', 'Wetenschap')]
+    if path.startswith('/pbl/'):
+        return [('/wetenschap/', 'Wetenschap'), ('/pbl/', 'Problem Based Learning')]
+    if path.startswith('/wetenschap/'):
+        return [('/wetenschap/', 'Wetenschap')]
+    if path == '/hoe-schrijft-de-schrijver/':
+        return [('/in-de-media/', 'In de media')]
+    return []
+
+
+def kruimel_html(path, title):
+    ks = kruimels(path)
+    if not ks:
+        return ''
+    li = ''.join(f'<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">'
+                 f'<a itemprop="item" href="{h}"><span itemprop="name">{html.escape(t)}</span></a>'
+                 f'<meta itemprop="position" content="{i + 1}"></li>' for i, (h, t) in enumerate(ks))
+    li += f'<li aria-current="page">{html.escape(title)}</li>'
+    return (f'<nav class="kruimel" aria-label="Kruimelpad"><ol itemscope itemtype="https://schema.org/BreadcrumbList">'
+            f'{li}</ol></nav>\n')
+
+
+def sectie_van(path):
+    ks = kruimels(path)
+    return ks[0][0] if ks else path
+
+
 def layout(title, content, path, desc='', bodyclass=''):
+    sectie = sectie_van(path)
     navhtml = ''.join(
-        f'<a href="{h}"{" aria-current=\"page\"" if (h == path or (h != "/" and path.startswith(h))) else ""}>{t}</a>'
+        f'<a href="{h}"{" aria-current=\"page\"" if h == sectie else ""}>{t}</a>'
         for h, t in NAV)
+    content = kruimel_html(path, title) + content
     full_title = 'Jaap Gerritsma' if path == '/' else f'{title} · Jaap Gerritsma'
     desc = html.escape(desc or 'Jaap Gerritsma (1942–2025), medisch wetenschapper en schrijver.')
     return f'''<!doctype html>
@@ -280,6 +328,21 @@ for jaar, ps in per_jaar.items():
     blog += f'<section class="jaar"><h2 class="sectie"><span class="label">{jaar}</span></h2>{post_lijst(ps)}</section>'
 write('/blog/', layout('Blog', blog, '/blog/', 'Verhalen en columns van Jaap Gerritsma.'))
 
+# ---------- verhalen (BG-78): blog, sprookjes en het sprookje uit Opa vertelt op één plek ----------
+verhalen = f'''<header class="titel"><p class="label">Blog, sprookjes en verhalen</p><h1>Verhalen</h1></header>
+<div class="tekst">
+<p class="intro">Naast zijn boeken schreef Jaap korte verhalen voor zijn blog en sprookjes voor kinderen. Hier staan ze bij elkaar.</p>
+<h2 class="sectie"><span class="label">Uit het blog</span></h2>
+{post_lijst(posts[:5])}
+<p class="meer"><a href="/blog/">Alle {len(posts)} verhalen van het blog (2023–2025)</a></p>
+<h2 class="sectie"><span class="label">Sprookjes</span></h2>
+<ul class="lijst verhalen-lijst">
+<li><a href="/opa-vertelt/mijnheer-sjattodo/"><span class="label">Uit Opa vertelt · 2014</span><span class="lijst-titel">Mijnheer Sjattodo</span></a></li>
+<li><a href="/sprookjes/"><span class="label">Jaap over sprookjes</span><span class="lijst-titel">Sprookjes</span></a></li>
+</ul>
+</div>'''
+write('/verhalen/', layout('Verhalen', verhalen, '/verhalen/', 'Verhalen en sprookjes van Jaap Gerritsma: zijn blog, Mijnheer Sjattodo en meer.'))
+
 # ---------- berichten ----------
 for i, p in enumerate(posts):
     nieuwer = posts[i - 1] if i > 0 else None
@@ -289,7 +352,7 @@ for i, p in enumerate(posts):
     nav += f'<a class="nieuwer" href="{nieuwer["path"]}"><span class="label">Volgende</span>{html.escape(nieuwer["title"])}</a>' if nieuwer else '<span></span>'
     nav += '</nav>'
     doc = f'''<article class="tekst">
-<header class="titel"><p class="label"><a href="/blog/">Blog</a> · {nl_datum(p["date"])}</p><h1>{html.escape(p["title"])}</h1></header>
+<header class="titel"><p class="label">{nl_datum(p["date"])}</p><h1>{html.escape(p["title"])}</h1></header>
 {p["body"]}
 </article>
 {comments_html(p["comments"])}
@@ -347,12 +410,16 @@ def met_klabbertoet(page):
 # ---------- columns Medisch Contact (eigen pagina per column) ----------
 exec((HERE / 'columns_section.py').read_text(encoding='utf-8'))
 
+MEDIA_INTERVIEW = '''
+<h2>Interview</h2>
+<p><a href="/hoe-schrijft-de-schrijver/">Hoe schrijft de schrijver?</a> In mei 2020, rond het verschijnen van Klabbertoet, beantwoordde Jaap vragen van zijn uitgever over zijn manier van schrijven.</p>'''
+
 # ---------- pagina's ----------
 for slug, p in pages.items():
     if slug == 'klabbertoet':
         p['body'] = klabbertoet_body(p['body'])
     if slug == 'in-de-media':
-        p['body'] = zonder_l1_links(p['body'])
+        p['body'] = zonder_l1_links(p['body']) + MEDIA_INTERVIEW
     doc = f'''<article class="tekst">
 <header class="titel"><h1>{html.escape(p["title"])}</h1></header>
 {p["body"]}
@@ -377,7 +444,7 @@ exec((HERE / 'pbl_section.py').read_text(encoding='utf-8'))
 <header class="titel"><h1>Deze pagina bestaat niet meer</h1></header>
 <p>Misschien is het adres veranderd. Begin bij <a href="/">Over Jaap</a> of kijk in het <a href="/blog/">overzicht van alle verhalen</a>.</p>
 </article>''', '/404/'), encoding='utf-8')
-urls = ['/', '/boeken/', SCHRIJVER, '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths
+urls = ['/', '/boeken/', SCHRIJVER, '/verhalen/', '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths
 (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                  + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')

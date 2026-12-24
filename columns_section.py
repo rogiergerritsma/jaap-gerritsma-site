@@ -13,6 +13,11 @@ REEKSEN = [
 ]
 column_paths = []
 
+# Foto's uit Jaaps dia-verzameling bij een reeks (BG-79)
+REEKS_FOTO = {
+    'lepra-in-nigeria': ('/assets/columns/nigeria-bureau.jpg', 'Jaap aan zijn bureau in Nigeria. Dia uit zijn verzameling.'),
+}
+
 # Lepra in Nigeria volgens de jaarregisters van Medisch Contact 1991 (46e jaargang) en 1992 (47e jaargang).
 # Alleen gebruikt zolang columns_src/lepra-in-nigeria.json ontbreekt; de teksten staan sinds 24-12-2026 in dat bestand (OCR van de MC-pdf's).
 LEPRA = [('Prof. P', '36', '1991', 1048), ('Lagos', '41', '1991', 1202), ('Mrs. B', '42', '1991', 1257),
@@ -52,7 +57,7 @@ def column_pagina(reeks, cols, i):
             if volgende else f'<a class="nieuwer" href="/columns/"><span class="label">Columns</span>Alle reeksen</a>')
     nav += '</nav>'
     doc = f'''<article class="tekst column">
-<header class="titel"><p class="label"><a href="/columns/">Columns</a> · <a href="/columns/#{reeks["slug"]}">{html.escape(reeks["titel"])}</a> · {i + 1} van {len(cols)}</p>
+<header class="titel"><p class="label">Column {i + 1} van {len(cols)}</p>
 <h1>{html.escape(c["titel"])}</h1>
 <p class="bron">{html.escape(c["bron"])}</p></header>
 {c["body"]}
@@ -82,7 +87,10 @@ def reeks_blok(reeks):
                     f'<span class="lijst-titel">{html.escape(c["titel"])}</span></a></li>' for c in cols)
     download = (f'\n<p class="download"><a href="{UPLOADS}{reeks["zip"]}">Alle columns {html.escape(reeks["titel"])} als e-book (EPUB, zip-bestand)</a></p>'
                 if reeks['zip'] else '')
-    return (kop + f' · {len(cols)} columns</p>\n<div class="inleiding">{d["intro"]}</div>\n'
+    foto = REEKS_FOTO.get(reeks['slug'])
+    fig = (f'<figure class="reeks-foto"><img src="{foto[0]}" alt="{html.escape(foto[1])}">'
+           f'<figcaption>{html.escape(foto[1])}</figcaption></figure>\n' if foto else '')
+    return (kop + f' · {len(cols)} columns</p>\n{fig}<div class="inleiding">{d["intro"]}</div>\n'
             f'<ul class="lijst columns-lijst">{lijst}</ul>' + download)
 
 

@@ -67,7 +67,7 @@ if PBL_SRC.exists():
         '</div>')
     cover = (
         '<article class="tekst boek-pbl">\n'
-        '<header class="titel"><p class="label"><a href="/wetenschap/">Wetenschap</a> &middot; E-book &middot; 2001</p>'
+        '<header class="titel"><p class="label">E-book &middot; 2001</p>'
         f'<h1>{PBL_TITEL}</h1>\n'
         '<p class="ondertitel">Jaap Gerritsma, Eldryd Parry, Gani Alabi en Remi Verduin</p></header>\n'
         '<p>Een handleiding voor probleemgestuurd onderwijs in de opleiding van gezondheidswerkers in lepra en '
@@ -94,7 +94,7 @@ if PBL_SRC.exists():
         nav += '</nav>'
         doc = (
             '<article class="tekst boek-pbl" lang="en">\n'
-            f'<header class="titel"><p class="label"><a href="/pbl/">{PBL_TITEL}</a></p>'
+            '<header class="titel"><p class="label">E-book &middot; 2001</p>'
             f'<h1>{html.escape(c["titel"])}</h1></header>\n'
             f'{c["body"]}\n</article>\n{nav}\n'
             f'<details class="toc-blok"><summary class="label">Inhoud</summary>{toc(c["slug"])}</details>')
