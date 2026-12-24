@@ -239,3 +239,18 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .toc-blok { max-width: var(--maat); margin: 2rem auto 0; }
 .toc-blok summary { cursor: pointer; padding: .6rem 0; }
 .colofon .rol { margin-top: .9rem; padding-top: .8rem; border-top: 1px solid var(--lijn); font-style: italic; color: var(--inkt-zacht); }
+
+/* columns Medisch Contact */
+.titel .bron { margin: .8rem 0 0; color: var(--inkt-zacht); font-style: italic; }
+.tekst h2[id] { margin-top: 3.2rem; scroll-margin-top: 6rem; }
+.tekst h2[id] + .label { margin: -.4rem 0 1rem; }
+.tekst .inleiding p { font-style: italic; color: var(--inkt-zacht); }
+.tekst .columns-lijst { padding-left: 0; margin: 1rem 0 1.2rem; border-top: 1px solid var(--lijn); }
+.tekst .columns-lijst a { padding: .8rem 0; }
+.tekst .columns-lijst .lijst-titel { font-size: 1.15rem; }
+.tekst .download { font-size: 1rem; }
+.tekst .nog-niet li { padding: .8rem 0; color: var(--inkt-zacht); }
+.tekst .nog-niet .lijst-titel { color: var(--inkt-zacht); }
+.columns-tijdlijn { margin-bottom: 1rem; }
+.columns-tijdlijn h3 a { color: inherit; text-decoration: none; }
+.columns-tijdlijn h3 a:hover { color: var(--groen); }

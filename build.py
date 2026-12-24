@@ -344,6 +344,9 @@ def met_klabbertoet(page):
     return page.replace(css, css + ''.join(f'\n<link rel="stylesheet" href="/assets/{n}.css">' for n in ('tijdlijn', 'klabbertoet')), 1)
 
 
+# ---------- columns Medisch Contact (eigen pagina per column) ----------
+exec((HERE / 'columns_section.py').read_text(encoding='utf-8'))
+
 # ---------- pagina's ----------
 for slug, p in pages.items():
     if slug == 'klabbertoet':
@@ -362,6 +365,8 @@ for slug, p in pages.items():
         page = met_maretak(page)
     if slug == 'klabbertoet':
         page = met_klabbertoet(page)
+    if slug == 'columns' and COL_SRC.exists():
+        page = met_columns(page)
     write(p['path'], page)
 
 # ---------- e-book PBL ----------
@@ -372,7 +377,7 @@ exec((HERE / 'pbl_section.py').read_text(encoding='utf-8'))
 <header class="titel"><h1>Deze pagina bestaat niet meer</h1></header>
 <p>Misschien is het adres veranderd. Begin bij <a href="/">Over Jaap</a> of kijk in het <a href="/blog/">overzicht van alle verhalen</a>.</p>
 </article>''', '/404/'), encoding='utf-8')
-urls = ['/', '/boeken/', SCHRIJVER, '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths
+urls = ['/', '/boeken/', SCHRIJVER, '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths
 (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                  + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
