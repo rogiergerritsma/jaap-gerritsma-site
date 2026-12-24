@@ -11,7 +11,13 @@
   const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
   let peaks = [];
   try { peaks = JSON.parse(speler.dataset.golf); } catch (e) {}
-  peaks.forEach(p => { const i = document.createElement('i'); i.style.height = Math.round(p * 100) + '%'; golf.appendChild(i); });
+  // Aantal balken past zich aan de breedte aan (ca. 5 px per balk), zodat ze op een telefoon niet tot haarlijnen krimpen.
+  const n = Math.max(24, Math.min(peaks.length, Math.floor(golf.clientWidth / 5)));
+  for (let k = 0; k < n; k++) {
+    const a = Math.floor(k * peaks.length / n), b = Math.max(a + 1, Math.floor((k + 1) * peaks.length / n));
+    const p = Math.max(...peaks.slice(a, b));
+    const i = document.createElement('i'); i.style.height = Math.round(p * 100) + '%'; golf.appendChild(i);
+  }
   const balken = golf.querySelectorAll('i');
   tijd.textContent = '0:00 / ' + mmss(duur);
   const speel = () => audio.play().catch(() => {});

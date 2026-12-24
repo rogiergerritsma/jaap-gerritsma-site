@@ -268,10 +268,10 @@ over_body = re.sub(r'<figure[^>]*>(?:(?!</figure>).)*' + re.escape(portret) + r'
 over_body = re.sub(r'<hr/>\s*(?:<p>(?:Kijk|Luister)[^\n]*?</p>\s*)+', '<hr/>\n', over_body)
 media = pages.get('in-de-media')
 # Radio L1, januari 2015: de twee delen samengevoegd tot één bestand (BG-80).
-# Deel 2 begint na 363,1 s + 1,5 s stilte. Golfvorm (120 balken) berekend uit het mp3-bestand.
+# De twee delen lopen naadloos in elkaar over (deel 2 begint op 363,1 s). Golfvorm (120 balken) berekend uit het mp3-bestand.
 RADIO = '/assets/audio/opa-vertelt-l1-2015.mp3'
-RADIO_DUUR = 661.0
-RADIO_GOLF = "[0.78, 0.74, 0.53, 0.67, 0.68, 0.69, 0.6, 0.6, 0.71, 0.73, 0.66, 0.76, 0.71, 0.75, 0.7, 0.92, 0.8, 0.9, 0.79, 0.8, 0.73, 0.79, 0.67, 0.63, 0.68, 0.77, 0.81, 0.87, 0.9, 0.74, 0.76, 0.63, 0.72, 0.76, 0.79, 0.72, 0.93, 0.73, 0.72, 0.85, 0.7, 0.51, 0.67, 0.68, 0.61, 0.83, 0.84, 0.86, 0.81, 0.79, 0.91, 0.82, 0.64, 0.52, 1.0, 0.94, 0.86, 0.85, 0.64, 0.64, 0.66, 0.72, 0.74, 0.82, 0.89, 0.63, 0.64, 0.67, 0.67, 0.69, 0.83, 0.65, 0.78, 0.67, 0.8, 0.74, 0.7, 0.7, 0.82, 0.7, 0.74, 0.73, 0.82, 0.76, 0.78, 0.74, 0.84, 0.68, 0.71, 0.69, 0.67, 0.78, 0.7, 0.66, 0.85, 0.82, 0.78, 0.7, 0.68, 0.68, 0.72, 0.79, 0.73, 0.82, 0.69, 0.67, 0.92, 0.95, 0.87, 0.75, 0.89, 0.81, 0.64, 0.65, 0.76, 0.72, 0.86, 0.76, 1.0, 0.66]"
+RADIO_DUUR = 659.5
+RADIO_GOLF = "[0.76, 0.72, 0.51, 0.65, 0.66, 0.67, 0.6, 0.58, 0.7, 0.71, 0.66, 0.73, 0.7, 0.73, 0.68, 0.89, 0.78, 0.88, 0.77, 0.78, 0.73, 0.77, 0.63, 0.63, 0.66, 0.74, 0.8, 0.83, 0.89, 0.7, 0.75, 0.64, 0.69, 0.74, 0.72, 0.72, 0.9, 0.74, 0.67, 0.83, 0.69, 0.55, 0.64, 0.64, 0.58, 0.83, 0.83, 0.79, 0.81, 0.77, 0.89, 0.81, 0.63, 0.6, 1.0, 0.93, 0.84, 0.78, 0.64, 0.6, 0.68, 0.7, 0.71, 0.84, 0.83, 0.63, 0.6, 0.67, 0.67, 0.67, 0.8, 0.65, 0.74, 0.65, 0.79, 0.7, 0.7, 0.68, 0.8, 0.71, 0.71, 0.7, 0.81, 0.74, 0.78, 0.69, 0.82, 0.67, 0.67, 0.69, 0.61, 0.77, 0.69, 0.65, 0.84, 0.8, 0.75, 0.67, 0.64, 0.67, 0.71, 0.78, 0.7, 0.8, 0.67, 0.67, 0.9, 0.92, 0.83, 0.74, 0.86, 0.79, 0.62, 0.63, 0.74, 0.71, 0.83, 0.74, 0.97, 0.64]"
 RADIO_SPELER = f'''    <div class="radiospeler" data-duur="{RADIO_DUUR}" data-golf="{html.escape(RADIO_GOLF)}">
       <div class="speler">
         <button class="grootspeel" type="button" aria-label="Afspelen of pauzeren">
@@ -279,14 +279,10 @@ RADIO_SPELER = f'''    <div class="radiospeler" data-duur="{RADIO_DUUR}" data-go
           <svg class="ic-pauze" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h4v16H7zM13 4h4v16h-4z" fill="currentColor"/></svg>
         </button>
         <div class="golfvak">
-          <div class="nu"><span>Opa vertelt · Radio L1</span><span class="tijd">0:00</span></div>
+          <div class="nu"><span>Opa vertelt<span class="breed"> · Radio L1</span></span><span class="tijd">0:00</span></div>
           <div class="golf" aria-hidden="true"></div>
         </div>
       </div>
-      <ul class="delen">
-        <li><button type="button" data-start="0"><span>Deel 1</span><small>0:00 · 6:03</small></button></li>
-        <li><button type="button" data-start="364.6"><span>Deel 2</span><small>6:04 · 4:56</small></button></li>
-      </ul>
       <audio preload="metadata" src="{RADIO}"></audio>
     </div>
 '''
@@ -427,9 +423,12 @@ def met_klabbertoet(page):
 # ---------- columns Medisch Contact (eigen pagina per column) ----------
 exec((HERE / 'columns_section.py').read_text(encoding='utf-8'))
 
+MEDIA_STUDIO = '''<figure class="studio"><img src="/wp-content/uploads/2015/01/opa_vertelt.jpg" alt="Jaap Gerritsma in de studio van L1 met Opa vertelt" width="1000" height="750">
+<figcaption>Jaap Gerritsma in de studio van L1</figcaption></figure>
+'''
 MEDIA_INTERVIEW = '''
-<h2 class="los">Interview</h2>
-<p><a href="/hoe-schrijft-de-schrijver/">Hoe schrijft de schrijver?</a> In mei 2020, rond het verschijnen van Klabbertoet, beantwoordde Jaap vragen van zijn uitgever over zijn manier van schrijven.</p>'''
+<hr/>
+<p><strong>Interview</strong><br><a href="/hoe-schrijft-de-schrijver/">Hoe schrijft de schrijver?</a> In mei 2020, rond het verschijnen van Klabbertoet, beantwoordde Jaap vragen van zijn uitgever over zijn manier van schrijven.</p>'''
 
 # ---------- pagina's ----------
 for slug, p in pages.items():
@@ -437,8 +436,9 @@ for slug, p in pages.items():
         p['body'] = klabbertoet_body(p['body'])
     if slug == 'in-de-media':
         p['body'] = zonder_l1_links(p['body'])
-        p['body'] = re.sub(r'<p>Deel 1:</p>\s*<figure><audio[^>]*>.*?</audio></figure>\s*<p>Deel 2:</p>\s*<figure><audio[^>]*>.*?</audio></figure>',
-                           lambda m: RADIO_SPELER, p['body'], count=1, flags=re.S)
+        p['body'] = re.sub(r'<p>Deel 1:</p>\s*<figure><audio[^>]*>.*?</audio></figure>\s*<p>Deel 2:</p>\s*<figure><audio[^>]*>.*?</audio></figure>\s*'
+                           r'<p>Jaap Gerritsma in de studio van L1</p>\s*<figure class="alignleft">.*?</figure>',
+                           lambda m: MEDIA_STUDIO + RADIO_SPELER, p['body'], count=1, flags=re.S)
         p['body'] += MEDIA_INTERVIEW
     doc = f'''<article class="tekst">
 <header class="titel"><h1>{html.escape(p["title"])}</h1></header>

@@ -273,7 +273,6 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .radiospeler .speler { display: flex; align-items: center; gap: 1.25rem; padding: 1.25rem 1.4rem; background: #EFEADF; border-radius: 4px; }
 .radiospeler .grootspeel { -webkit-appearance: none; appearance: none; flex: none; width: 60px; height: 60px; border-radius: 50%; border: 0; padding: 0;
   cursor: pointer; background: var(--groen); color: var(--papier); display: grid; place-items: center; transition: background .2s; }
-.radiospeler .grootspeel:hover { background: var(--inkt); }
 .radiospeler .grootspeel svg { width: 22px; height: 22px; }
 .radiospeler .ic-pauze, .radiospeler.speelt .ic-speel { display: none; }
 .radiospeler.speelt .ic-pauze { display: block; }
@@ -287,8 +286,11 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .radiospeler .delen li { margin: 0; border-bottom: 1px solid var(--lijn); }
 .radiospeler .delen button { -webkit-appearance: none; appearance: none; width: 100%; display: flex; justify-content: space-between; gap: 1rem;
   background: none; border: 0; padding: .85rem .2rem; font: inherit; color: var(--inkt); cursor: pointer; text-align: left; transition: padding .2s; }
-.radiospeler .delen button:hover { padding-left: .6rem; }
 .radiospeler .delen button.actief { box-shadow: inset 3px 0 0 var(--groen); padding-left: .8rem; }
 .radiospeler .delen small { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .75rem; color: var(--inkt-zacht); }
 @media (max-width: 560px) { .radiospeler .speler { padding: 1rem; gap: .9rem; } .radiospeler .grootspeel { width: 52px; height: 52px; } }
-.tekst h2.los { clear: both; }
+.tekst figure.studio { margin: 1.5rem 0 0; }
+.tekst figure.studio img { width: 100%; height: auto; border-radius: 4px; }
+.tekst figure.studio figcaption { text-align: left; }
+@media (hover: hover) { .radiospeler .grootspeel:hover { background: var(--inkt); } }
+@media (max-width: 560px) { .radiospeler .breed { display: none; } }
