@@ -318,8 +318,16 @@ def zonder_l1_links(body):
     return re.sub(r'<a href="http://www\.l1\.nl/[^>]*>(.*?)</a>', r'\1', body, flags=re.S)
 
 
+def zonder_dode_winkels(body):
+    """TIC-shop heeft Klabbertoet niet meer en boekenroute.nl bestaat niet meer (24-12-2026). Bol.com blijft."""
+    return re.sub(r'<br\s*/?>\s*<a [^>]*boekenroute\.nl/[^>]*>.*?</a>\s*<br\s*/?>\s*Of bij de uitgever zelf <a [^>]*ticshop\.nl/[^>]*>.*?</a>\s*',
+                  '', body, flags=re.S)
+
+
 # ---------- pagina's ----------
 for slug, p in pages.items():
+    if slug == 'klabbertoet':
+        p['body'] = zonder_dode_winkels(p['body'])
     if slug == 'in-de-media':
         p['body'] = zonder_l1_links(p['body'])
     doc = f'''<article class="tekst">
