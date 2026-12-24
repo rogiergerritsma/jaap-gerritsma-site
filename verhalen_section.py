@@ -1,0 +1,65 @@
+# Overzicht Verhalen (BG-78) met korte verhalen uit de bundels van het Heerlens Schrijfcafé (BG-82).
+# Teksten in verhalen_src/<slug>.txt, uit Jaaps archief. Bundel en jaar volgens zijn eigen lijst van publicaties.
+# In "Tom Dom" is de naam van zijn vrouw vervangen door "mijn vrouw" (keuze Rogier, 24-12-2026).
+VERHAAL_SRC = HERE / 'verhalen_src'
+KORTE_VERHALEN = [
+    dict(slug='toen-sloeg-ze-haar-armen-om-me-heen', titel='Toen sloeg ze haar armen om me heen', jaar='2010', bundel='Sporen',
+         inleiding='Een bezoek aan de rotsgraven van de Toraja op Celebes.'),
+    dict(slug='van-woorden-beroofd', titel='Van woorden beroofd', jaar='2011', bundel='Letter & lijn',
+         inleiding='Een rollenspel over stemmenhoren, van binnenuit beleefd.'),
+    dict(slug='wilde-koeien-korte-hoorns', titel='Wilde koeien, korte hoorns', jaar='2013', bundel='Plek van herinnering',
+         inleiding='Een koe op de A2, bij Gronsveld.'),
+    dict(slug='tom-dom', titel='Tom Dom', jaar='2015', bundel='Mijn Tijd',
+         inleiding='Met de camper vast op een Franse markt.'),
+    dict(slug='kappers-jacht', titel='Kapper’s jacht', jaar='2015', bundel='Mijn Tijd',
+         inleiding='Bij de kapper op de campus van Michigan State University.'),
+]
+verhaal_paths = []
+
+
+def verhaal_pagina(v, i):
+    alinea = [p.strip() for p in (VERHAAL_SRC / f'{v["slug"]}.txt').read_text(encoding='utf-8').split('\n\n') if p.strip()]
+    body = '\n'.join(f'<p>{html.escape(p)}</p>' for p in alinea)
+    vorige = KORTE_VERHALEN[i - 1] if i > 0 else None
+    volgende = KORTE_VERHALEN[i + 1] if i + 1 < len(KORTE_VERHALEN) else None
+    nav = '<nav class="buren" aria-label="Meer verhalen">'
+    nav += (f'<a class="ouder" href="/verhalen/{vorige["slug"]}/"><span class="label">Vorig verhaal</span>{html.escape(vorige["titel"])}</a>'
+            if vorige else '<a class="ouder" href="/verhalen/"><span class="label">Verhalen</span>Terug naar het overzicht</a>')
+    nav += (f'<a class="nieuwer" href="/verhalen/{volgende["slug"]}/"><span class="label">Volgend verhaal</span>{html.escape(volgende["titel"])}</a>'
+            if volgende else '<span></span>')
+    nav += '</nav>'
+    doc = f'''<article class="tekst verhaal">
+<header class="titel"><p class="label">Kort verhaal · {v["jaar"]}</p><h1>{html.escape(v["titel"])}</h1>
+<p class="bron">Verschenen in de bundel <em>{html.escape(v["bundel"])}</em> van het Heerlens Schrijfcafé ({v["jaar"]})</p></header>
+{body}
+</article>
+{nav}'''
+    path = f'/verhalen/{v["slug"]}/'
+    write(path, layout(v['titel'], doc, path, f'{v["titel"]}, kort verhaal van Jaap Gerritsma ({v["jaar"]}). {v["inleiding"]}'))
+    verhaal_paths.append(path)
+
+
+if VERHAAL_SRC.exists():
+    for i, v in enumerate(KORTE_VERHALEN):
+        verhaal_pagina(v, i)
+
+korte_lijst = ''.join(
+    f'<li><a href="/verhalen/{v["slug"]}/"><span class="label">{v["jaar"]} · bundel {html.escape(v["bundel"])}</span>'
+    f'<span class="lijst-titel">{html.escape(v["titel"])}</span><p class="ex">{html.escape(v["inleiding"])}</p></a></li>'
+    for v in KORTE_VERHALEN) if VERHAAL_SRC.exists() else ''
+
+verhalen = f'''<header class="titel"><p class="label">Blog, sprookjes en verhalen</p><h1>Verhalen</h1></header>
+<div class="tekst">
+<p class="intro">Naast zijn boeken schreef Jaap korte verhalen, voor zijn blog, voor de bundels van het Heerlens Schrijfcafé en sprookjes voor kinderen. Hier staan ze bij elkaar.</p>
+<h2 class="sectie"><span class="label">Uit het blog</span></h2>
+{post_lijst(posts[:5])}
+<p class="meer"><a href="/blog/">Alle {len(posts)} verhalen van het blog (2023–2025)</a></p>
+<h2 class="sectie"><span class="label">Korte verhalen</span></h2>
+<ul class="lijst verhalen-lijst">{korte_lijst}</ul>
+<h2 class="sectie"><span class="label">Sprookjes</span></h2>
+<ul class="lijst verhalen-lijst">
+<li><a href="/opa-vertelt/mijnheer-sjattodo/"><span class="label">Uit Opa vertelt · 2014</span><span class="lijst-titel">Mijnheer Sjattodo</span></a></li>
+<li><a href="/sprookjes/"><span class="label">Jaap over sprookjes</span><span class="lijst-titel">Sprookjes</span></a></li>
+</ul>
+</div>'''
+write('/verhalen/', layout('Verhalen', verhalen, '/verhalen/', 'Verhalen en sprookjes van Jaap Gerritsma: zijn blog, korte verhalen, Mijnheer Sjattodo en meer.'))

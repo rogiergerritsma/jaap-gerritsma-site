@@ -1,4 +1,4 @@
-# Artikelen van Jaap in Medisch Contact (1984-1990), elk als leesbare pagina onder /wetenschap/ (BG-77).
+# Artikelen van Jaap in Medisch Contact (1984-2014), elk als leesbare pagina onder /wetenschap/ (BG-77).
 # Bron: artikelen_src/<slug>.txt, OCR van de MC-pdf's, met de hand nagekeken. Opmaak:
 #   "> " inleiding, "## " / "### " kop, ">> " citaat, [[box titel]]...[[/box]] kader,
 #   [[fig bestand | onderschrift]] figuur, [[html]]...[[/html]] tabel, "## Literatuur" gevolgd door "1. ..." regels.
@@ -12,7 +12,13 @@ ARTIKELEN = [
          auteurs='J.G.M. Gerritsma en Mw. M. Kuilboer', bron='Medisch Contact nr. 13, 28 maart 1986, blz. 396', jaar='1986'),
     dict(slug='attitude', titel='Attitude, is dat aan te leren?', ondertitel='Attitude- en persoonlijkheidsvorming in de medische opleiding',
          auteurs='V. Batenburg en J.G.M. Gerritsma', bron='Medisch Contact nr. 35, 31 augustus 1990, blz. 1016', jaar='1990'),
+    dict(slug='stemmenhoren', titel='Behandel ‘stemmenhoren’ en niet ‘schizofrenie’',
+         ondertitel='Concrete symptomen zijn beter aan te pakken dan hypothetisch ziektebeeld',
+         auteurs='Prof. dr. Marius Romme en Dr. Jaap Gerritsma', bron='Medisch Contact, jaargang 69, april 2014', jaar='2014',
+         noot='Tekst uit het archief van Jaap, zoals hij die naar Medisch Contact stuurde. De gedrukte versie kan iets afwijken.'),
 ]
+MC_NOOT = ('Overgenomen uit Medisch Contact. De tekst is ingelezen uit het archief van het blad; '
+           'opmaak en afbeeldingen kunnen afwijken van het origineel.')
 artikel_paths = []
 
 
@@ -78,7 +84,7 @@ def artikel_pagina(a, i):
 <h1>{html.escape(a["titel"])}</h1>{f'<p class="ondertitel">{html.escape(a["ondertitel"])}</p>' if a.get("ondertitel") else ''}
 <p class="bron">{html.escape(a["auteurs"])} · {html.escape(a["bron"])}</p></header>
 {artikel_html(tekst)}
-<p class="noot">Overgenomen uit Medisch Contact. De tekst is ingelezen uit het archief van het blad; opmaak en afbeeldingen kunnen afwijken van het origineel.</p>
+<p class="noot">{html.escape(a.get("noot", MC_NOOT))}</p>
 </article>
 {nav}'''
     path = f'/wetenschap/{a["slug"]}/'
@@ -86,7 +92,7 @@ def artikel_pagina(a, i):
     artikel_paths.append(path)
 
 
-ARTIKELEN_LIJST = ('<h2>Artikelen in Medisch Contact</h2>\n<p>Vier van zijn artikelen uit de jaren 1984–1990 zijn hier te lezen.</p>\n'
+ARTIKELEN_LIJST = ('<h2>Artikelen in Medisch Contact</h2>\n<p>Een paar van zijn artikelen zijn hier te lezen. Zijn eigen lijst van publicaties tot 1995 staat op <a href="/wetenschap/publicaties/">een aparte pagina</a>.</p>\n'
                    '<ul class="lijst columns-lijst">' + ''.join(
                        f'<li><a href="/wetenschap/{a["slug"]}/"><span class="label">{a["bron"].replace("Medisch Contact ", "MC ")}</span>'
                        f'<span class="lijst-titel">{html.escape(a["titel"])}</span></a></li>' for a in ARTIKELEN) + '</ul>')
@@ -99,3 +105,44 @@ if ART_SRC.exists():
         m = re.search(r'(<p>[^<]*Daarnaast schreef hij veel artikelen[^<]*</p>)', body)
         pages['wetenschap']['body'] = (body.replace(m.group(1), m.group(1) + '\n' + ARTIKELEN_LIJST, 1) if m
                                        else body + '\n' + ARTIKELEN_LIJST)
+
+
+# ---------- publicatielijst (BG-82): zijn eigen lijst tot 1995, overgetypt uit vier foto's ----------
+PUB_LINKS = {'Besliskunde. Een nieuwe loot': 'besliskunde', 'Computer als deus ex machina': 'computer-als-deus-ex-machina',
+             'Wat verwachten studenten van computers': 'studenten-en-computers'}
+
+
+def publicaties_pagina():
+    bron = ART_SRC / 'publicaties.txt'
+    if not bron.exists():
+        return
+    delen, huidig = [], None
+    for regel in bron.read_text(encoding='utf-8').splitlines():
+        regel = regel.strip()
+        if not regel:
+            continue
+        if regel.startswith('## '):
+            huidig = (regel[3:], []); delen.append(huidig); continue
+        tekst = html.escape(regel)
+        for sleutel, slug in PUB_LINKS.items():
+            if sleutel in regel:
+                tekst += f' <a class="lees" href="/wetenschap/{slug}/">Lees het artikel</a>'
+        huidig[1].append(f'<li>{tekst}</li>')
+    blokken = ''.join(f'<h2>{html.escape(k)}</h2><ul class="publicaties">{"".join(items)}</ul>' for k, items in delen)
+    later = ('<h2>Later</h2><ul class="publicaties">'
+             '<li>Gerritsma, J.G.M., E. Parry, G. Alabi, R. Verduin: Problem Based Learning in Leprosy and Tuberculosis. E-book, 2001. '
+             '<a class="lees" href="/pbl/">Lees het e-book</a></li>'
+             '<li>Romme, M., J. Gerritsma: Behandel ‘stemmenhoren’ en niet ‘schizofrenie’. Medisch Contact 69, april 2014. '
+             '<a class="lees" href="/wetenschap/stemmenhoren/">Lees het artikel</a></li></ul>')
+    doc = f'''<article class="tekst artikel">
+<header class="titel"><p class="label">1974–1995</p><h1>Publicaties</h1></header>
+<p class="lead">De lijst die Jaap zelf bijhield van zijn boeken en artikelen over medisch onderwijs, zoals hij die typte. Overgenomen van vier foto's uit zijn archief.</p>
+{blokken}
+{later}
+</article>'''
+    write('/wetenschap/publicaties/', layout('Publicaties', doc, '/wetenschap/publicaties/',
+                                             'Publicatielijst van Jaap Gerritsma over medisch onderwijs, 1974–1995.'))
+    artikel_paths.append('/wetenschap/publicaties/')
+
+
+publicaties_pagina()

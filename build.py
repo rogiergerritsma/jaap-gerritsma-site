@@ -110,7 +110,7 @@ def kruimels(path):
         return [('/boeken/', 'Boeken')]
     if path.startswith('/opa-vertelt/'):
         return [('/boeken/', 'Boeken'), ('/opa-vertelt/', 'Opa vertelt')]
-    if path in ('/blog/', '/sprookjes/'):
+    if path in ('/blog/', '/sprookjes/') or path.startswith('/verhalen/'):
         return [('/verhalen/', 'Verhalen')]
     if re.match(r'/\d{4}/', path):
         return [('/verhalen/', 'Verhalen'), ('/blog/', 'Blog')]
@@ -343,19 +343,7 @@ for jaar, ps in per_jaar.items():
 write('/blog/', layout('Blog', blog, '/blog/', 'Verhalen en columns van Jaap Gerritsma.'))
 
 # ---------- verhalen (BG-78): blog, sprookjes en het sprookje uit Opa vertelt op één plek ----------
-verhalen = f'''<header class="titel"><p class="label">Blog, sprookjes en verhalen</p><h1>Verhalen</h1></header>
-<div class="tekst">
-<p class="intro">Naast zijn boeken schreef Jaap korte verhalen voor zijn blog en sprookjes voor kinderen. Hier staan ze bij elkaar.</p>
-<h2 class="sectie"><span class="label">Uit het blog</span></h2>
-{post_lijst(posts[:5])}
-<p class="meer"><a href="/blog/">Alle {len(posts)} verhalen van het blog (2023–2025)</a></p>
-<h2 class="sectie"><span class="label">Sprookjes</span></h2>
-<ul class="lijst verhalen-lijst">
-<li><a href="/opa-vertelt/mijnheer-sjattodo/"><span class="label">Uit Opa vertelt · 2014</span><span class="lijst-titel">Mijnheer Sjattodo</span></a></li>
-<li><a href="/sprookjes/"><span class="label">Jaap over sprookjes</span><span class="lijst-titel">Sprookjes</span></a></li>
-</ul>
-</div>'''
-write('/verhalen/', layout('Verhalen', verhalen, '/verhalen/', 'Verhalen en sprookjes van Jaap Gerritsma: zijn blog, Mijnheer Sjattodo en meer.'))
+exec((HERE / 'verhalen_section.py').read_text(encoding='utf-8'))
 
 # ---------- berichten ----------
 for i, p in enumerate(posts):
@@ -470,7 +458,7 @@ exec((HERE / 'pbl_section.py').read_text(encoding='utf-8'))
 <header class="titel"><h1>Deze pagina bestaat niet meer</h1></header>
 <p>Misschien is het adres veranderd. Begin bij <a href="/">Over Jaap</a> of kijk in het <a href="/blog/">overzicht van alle verhalen</a>.</p>
 </article>''', '/404/'), encoding='utf-8')
-urls = ['/', '/boeken/', SCHRIJVER, '/verhalen/', '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths + artikel_paths
+urls = ['/', '/boeken/', SCHRIJVER, '/verhalen/', '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths + artikel_paths + verhaal_paths
 (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                  + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')

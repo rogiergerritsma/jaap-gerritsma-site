@@ -314,3 +314,6 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .tekst sup { line-height: 0; font-size: .68em; }
 .artikel .kader p { margin: 0 0 .55em; }
 .artikel .voetnoot { font-size: .88rem; color: var(--inkt-zacht); margin: .4rem 0; }
+.artikel .publicaties { padding-left: 0; list-style: none; font-size: .95rem; }
+.artikel .publicaties li { padding: .55rem 0; border-bottom: 1px solid var(--lijn); margin: 0; }
+.artikel .publicaties .lees { white-space: nowrap; font-size: .9rem; }
