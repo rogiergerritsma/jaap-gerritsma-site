@@ -318,16 +318,26 @@ def zonder_l1_links(body):
     return re.sub(r'<a href="http://www\.l1\.nl/[^>]*>(.*?)</a>', r'\1', body, flags=re.S)
 
 
-def zonder_dode_winkels(body):
-    """TIC-shop heeft Klabbertoet niet meer en boekenroute.nl bestaat niet meer (24-12-2026). Bol.com blijft."""
-    return re.sub(r'<br\s*/?>\s*<a [^>]*boekenroute\.nl/[^>]*>.*?</a>\s*<br\s*/?>\s*Of bij de uitgever zelf <a [^>]*ticshop\.nl/[^>]*>.*?</a>\s*',
+def klabbertoet_body(body):
+    """Dode links weg (TIC-shop, boekenroute.nl, Leestafel; 24-12-2026). De opdrachtfoto staat in klabbertoet_sectie.html."""
+    body = re.sub(r'<br\s*/?>\s*<a [^>]*boekenroute\.nl/[^>]*>.*?</a>\s*<br\s*/?>\s*Of bij de uitgever zelf <a [^>]*ticshop\.nl/[^>]*>.*?</a>\s*',
                   '', body, flags=re.S)
+    body = re.sub(r'<p>Lees de recensie van de Leestafel <a [^>]*>.*?</a></p>\s*', '', body, flags=re.S)
+    return re.sub(r'<figure[^>]*><a [^>]*IMG_0253[^>]*>.*?</figure>\s*', '', body, flags=re.S)
+
+
+def met_klabbertoet(page):
+    """Zet het ontstaan van het boek (klabbertoet_sectie.html) onder de tekst."""
+    sectie = (HERE / 'klabbertoet_sectie.html').read_text(encoding='utf-8')
+    page = page.replace('</article>', '</article>\n' + sectie, 1)
+    css = '<link rel="stylesheet" href="/assets/site.css">'
+    return page.replace(css, css + ''.join(f'\n<link rel="stylesheet" href="/assets/{n}.css">' for n in ('tijdlijn', 'klabbertoet')), 1)
 
 
 # ---------- pagina's ----------
 for slug, p in pages.items():
     if slug == 'klabbertoet':
-        p['body'] = zonder_dode_winkels(p['body'])
+        p['body'] = klabbertoet_body(p['body'])
     if slug == 'in-de-media':
         p['body'] = zonder_l1_links(p['body'])
     doc = f'''<article class="tekst">
@@ -340,6 +350,8 @@ for slug, p in pages.items():
         page = met_tijdlijn(page)
     if slug == 'bittere-maretak':
         page = met_maretak(page)
+    if slug == 'klabbertoet':
+        page = met_klabbertoet(page)
     write(p['path'], page)
 
 # ---------- e-book PBL ----------
