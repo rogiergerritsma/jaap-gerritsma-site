@@ -14,9 +14,7 @@ REEKSEN = [
 column_paths = []
 
 # Foto's uit Jaaps dia-verzameling bij een reeks (BG-79)
-REEKS_FOTO = {
-    'lepra-in-nigeria': ('/assets/columns/nigeria-bureau.jpg', 'Jaap aan zijn bureau in Nigeria. Dia uit zijn verzameling.'),
-}
+REEKS_FOTO = {}  # nigeria-031 weer weggehaald: niet Jaap (Rogier, 24-12-2026)
 
 # Lepra in Nigeria volgens de jaarregisters van Medisch Contact 1991 (46e jaargang) en 1992 (47e jaargang).
 # Alleen gebruikt zolang columns_src/lepra-in-nigeria.json ontbreekt; de teksten staan sinds 24-12-2026 in dat bestand (OCR van de MC-pdf's).
