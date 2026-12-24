@@ -272,11 +272,7 @@ media = pages.get('in-de-media')
 RADIO = '/assets/audio/opa-vertelt-l1-2015.mp3'
 RADIO_DUUR = 661.0
 RADIO_GOLF = "[0.78, 0.74, 0.53, 0.67, 0.68, 0.69, 0.6, 0.6, 0.71, 0.73, 0.66, 0.76, 0.71, 0.75, 0.7, 0.92, 0.8, 0.9, 0.79, 0.8, 0.73, 0.79, 0.67, 0.63, 0.68, 0.77, 0.81, 0.87, 0.9, 0.74, 0.76, 0.63, 0.72, 0.76, 0.79, 0.72, 0.93, 0.73, 0.72, 0.85, 0.7, 0.51, 0.67, 0.68, 0.61, 0.83, 0.84, 0.86, 0.81, 0.79, 0.91, 0.82, 0.64, 0.52, 1.0, 0.94, 0.86, 0.85, 0.64, 0.64, 0.66, 0.72, 0.74, 0.82, 0.89, 0.63, 0.64, 0.67, 0.67, 0.69, 0.83, 0.65, 0.78, 0.67, 0.8, 0.74, 0.7, 0.7, 0.82, 0.7, 0.74, 0.73, 0.82, 0.76, 0.78, 0.74, 0.84, 0.68, 0.71, 0.69, 0.67, 0.78, 0.7, 0.66, 0.85, 0.82, 0.78, 0.7, 0.68, 0.68, 0.72, 0.79, 0.73, 0.82, 0.69, 0.67, 0.92, 0.95, 0.87, 0.75, 0.89, 0.81, 0.64, 0.65, 0.76, 0.72, 0.86, 0.76, 1.0, 0.66]"
-radio_blok = f'''<section class="blok smal">
-  <h2 class="sectie"><span class="label">Op de radio</span></h2>
-  <div class="tekst radio">
-    <p>In januari 2015 ging Radio L1 met Jaap in gesprek over <a href="/opa-vertelt/">Opa vertelt</a>, moderne sprookjes met een wijze les.</p>
-    <div class="radiospeler" data-duur="{RADIO_DUUR}" data-golf="{html.escape(RADIO_GOLF)}">
+RADIO_SPELER = f'''    <div class="radiospeler" data-duur="{RADIO_DUUR}" data-golf="{html.escape(RADIO_GOLF)}">
       <div class="speler">
         <button class="grootspeel" type="button" aria-label="Afspelen of pauzeren">
           <svg class="ic-speel" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>
@@ -293,7 +289,12 @@ radio_blok = f'''<section class="blok smal">
       </ul>
       <audio preload="metadata" src="{RADIO}"></audio>
     </div>
-    <p class="meer"><a href="/in-de-media/">Meer in de media, ook over Ontstemde liefde</a></p>
+'''
+radio_blok = f'''<section class="blok smal">
+  <h2 class="sectie"><span class="label">Op de radio</span></h2>
+  <div class="tekst radio">
+    <p>In januari 2015 ging Radio L1 met Jaap in gesprek over <a href="/opa-vertelt/">Opa vertelt</a>, moderne sprookjes met een wijze les.</p>
+{RADIO_SPELER}    <p class="meer"><a href="/in-de-media/">Meer in de media, ook over Ontstemde liefde</a></p>
   </div>
 </section>'''
 over_body = re.sub(r'(Het vliegende Laatje(?:&nbsp;|\s)*)\(\s*2001\)', r'\1(2002)', over_body)  # jaar volgens het boek
@@ -427,7 +428,7 @@ def met_klabbertoet(page):
 exec((HERE / 'columns_section.py').read_text(encoding='utf-8'))
 
 MEDIA_INTERVIEW = '''
-<h2>Interview</h2>
+<h2 class="los">Interview</h2>
 <p><a href="/hoe-schrijft-de-schrijver/">Hoe schrijft de schrijver?</a> In mei 2020, rond het verschijnen van Klabbertoet, beantwoordde Jaap vragen van zijn uitgever over zijn manier van schrijven.</p>'''
 
 # ---------- pagina's ----------
@@ -435,7 +436,10 @@ for slug, p in pages.items():
     if slug == 'klabbertoet':
         p['body'] = klabbertoet_body(p['body'])
     if slug == 'in-de-media':
-        p['body'] = zonder_l1_links(p['body']) + MEDIA_INTERVIEW
+        p['body'] = zonder_l1_links(p['body'])
+        p['body'] = re.sub(r'<p>Deel 1:</p>\s*<figure><audio[^>]*>.*?</audio></figure>\s*<p>Deel 2:</p>\s*<figure><audio[^>]*>.*?</audio></figure>',
+                           lambda m: RADIO_SPELER, p['body'], count=1, flags=re.S)
+        p['body'] += MEDIA_INTERVIEW
     doc = f'''<article class="tekst">
 <header class="titel"><h1>{html.escape(p["title"])}</h1></header>
 {p["body"]}
@@ -450,6 +454,8 @@ for slug, p in pages.items():
         page = met_klabbertoet(page)
     if slug == 'columns' and COL_SRC.exists():
         page = met_columns(page)
+    if 'radiospeler' in page:
+        page = page.replace('</body>', '<script src="/assets/radio.js"></script>\n</body>', 1)
     write(p['path'], page)
 
 # ---------- e-book PBL ----------

@@ -291,3 +291,4 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .radiospeler .delen button.actief { box-shadow: inset 3px 0 0 var(--groen); padding-left: .8rem; }
 .radiospeler .delen small { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .75rem; color: var(--inkt-zacht); }
 @media (max-width: 560px) { .radiospeler .speler { padding: 1rem; gap: .9rem; } .radiospeler .grootspeel { width: 52px; height: 52px; } }
+.tekst h2.los { clear: both; }
