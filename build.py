@@ -267,16 +267,32 @@ over_body = re.sub(r'<figure[^>]*>(?:(?!</figure>).)*' + re.escape(portret) + r'
 # de losse 'Kijk/Luister ... hier'-regels vervangen door een eigen blok met de radiofragmenten
 over_body = re.sub(r'<hr/>\s*(?:<p>(?:Kijk|Luister)[^\n]*?</p>\s*)+', '<hr/>\n', over_body)
 media = pages.get('in-de-media')
-RADIO_1 = '/wp-content/uploads/2015/01/L1-Radio-leest-voor-uit-Opa-vertelt-fantastisch-verhalen.mp3'
-RADIO_2 = '/wp-content/uploads/2015/01/L1-Radio-leest-voor-uit-Opa-vertelt-fantastisch-verhalen-2.mp3'
+# Radio L1, januari 2015: de twee delen samengevoegd tot één bestand (BG-80).
+# Deel 2 begint na 363,1 s + 1,5 s stilte. Golfvorm (120 balken) berekend uit het mp3-bestand.
+RADIO = '/assets/audio/opa-vertelt-l1-2015.mp3'
+RADIO_DUUR = 661.0
+RADIO_GOLF = "[0.78, 0.74, 0.53, 0.67, 0.68, 0.69, 0.6, 0.6, 0.71, 0.73, 0.66, 0.76, 0.71, 0.75, 0.7, 0.92, 0.8, 0.9, 0.79, 0.8, 0.73, 0.79, 0.67, 0.63, 0.68, 0.77, 0.81, 0.87, 0.9, 0.74, 0.76, 0.63, 0.72, 0.76, 0.79, 0.72, 0.93, 0.73, 0.72, 0.85, 0.7, 0.51, 0.67, 0.68, 0.61, 0.83, 0.84, 0.86, 0.81, 0.79, 0.91, 0.82, 0.64, 0.52, 1.0, 0.94, 0.86, 0.85, 0.64, 0.64, 0.66, 0.72, 0.74, 0.82, 0.89, 0.63, 0.64, 0.67, 0.67, 0.69, 0.83, 0.65, 0.78, 0.67, 0.8, 0.74, 0.7, 0.7, 0.82, 0.7, 0.74, 0.73, 0.82, 0.76, 0.78, 0.74, 0.84, 0.68, 0.71, 0.69, 0.67, 0.78, 0.7, 0.66, 0.85, 0.82, 0.78, 0.7, 0.68, 0.68, 0.72, 0.79, 0.73, 0.82, 0.69, 0.67, 0.92, 0.95, 0.87, 0.75, 0.89, 0.81, 0.64, 0.65, 0.76, 0.72, 0.86, 0.76, 1.0, 0.66]"
 radio_blok = f'''<section class="blok smal">
   <h2 class="sectie"><span class="label">Op de radio</span></h2>
   <div class="tekst radio">
     <p>In januari 2015 ging Radio L1 met Jaap in gesprek over <a href="/opa-vertelt/">Opa vertelt</a>, moderne sprookjes met een wijze les.</p>
-    <p class="label">Deel 1</p>
-    <audio controls preload="none" src="{RADIO_1}"></audio>
-    <p class="label">Deel 2</p>
-    <audio controls preload="none" src="{RADIO_2}"></audio>
+    <div class="radiospeler" data-duur="{RADIO_DUUR}" data-golf="{html.escape(RADIO_GOLF)}">
+      <div class="speler">
+        <button class="grootspeel" type="button" aria-label="Afspelen of pauzeren">
+          <svg class="ic-speel" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>
+          <svg class="ic-pauze" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h4v16H7zM13 4h4v16h-4z" fill="currentColor"/></svg>
+        </button>
+        <div class="golfvak">
+          <div class="nu"><span>Opa vertelt · Radio L1</span><span class="tijd">0:00</span></div>
+          <div class="golf" aria-hidden="true"></div>
+        </div>
+      </div>
+      <ul class="delen">
+        <li><button type="button" data-start="0"><span>Deel 1</span><small>0:00 · 6:03</small></button></li>
+        <li><button type="button" data-start="364.6"><span>Deel 2</span><small>6:04 · 4:56</small></button></li>
+      </ul>
+      <audio preload="metadata" src="{RADIO}"></audio>
+    </div>
     <p class="meer"><a href="/in-de-media/">Meer in de media, ook over Ontstemde liefde</a></p>
   </div>
 </section>'''
@@ -305,7 +321,7 @@ home = f'''
 CSS_SITE = '<link rel="stylesheet" href="/assets/site.css">'
 write('/', layout('Over Jaap', home, '/', bodyclass='home')
       .replace(CSS_SITE, CSS_SITE + '\n<link rel="stylesheet" href="/assets/leven.css">', 1)
-      .replace('</body>', '<script src="/assets/leven.js"></script>\n</body>', 1))
+      .replace('</body>', '<script src="/assets/leven.js"></script>\n<script src="/assets/radio.js"></script>\n</body>', 1))
 
 # ---------- boeken ----------
 write('/boeken/', layout('Boeken', f'''
