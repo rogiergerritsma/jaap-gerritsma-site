@@ -1,0 +1,18 @@
+/* pagina Hoe schrijft de schrijver */
+.hs-kop { max-width: var(--breed); margin: 4rem auto 0; padding: 0 0 2.5rem; border-bottom: 1px solid var(--groen); }
+.hs-kop h1 { font-size: clamp(2.3rem, 6.5vw, 4rem); line-height: 1.04; font-weight: 450; letter-spacing: -.018em; margin: 0 0 1.2rem; text-wrap: balance; }
+.hs-kop p { max-width: 38rem; margin: 0; font-size: 1.3rem; line-height: 1.5; color: var(--inkt-zacht); }
+.hs { max-width: var(--breed); margin: 0 auto; display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0 4.5rem; align-items: start; }
+.hs nav { position: sticky; top: 6.5rem; padding-top: 2.6rem; }
+.hs nav ol { list-style: none; margin: 0; padding: 0; }
+.hs nav a { display: block; padding: .28rem 0; font-size: 1.02rem; line-height: 1.35; color: var(--inkt-zacht); text-decoration: none; }
+.hs nav a:hover, .hs nav a:focus-visible { color: var(--groen-donker); text-decoration: underline; }
+.hs-tekst { max-width: var(--maat); }
+.hs-tekst section { padding-top: 2.4rem; }
+.hs-tekst h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 450; margin: 0 0 .7rem; }
+.hs-tekst p { margin: 0 0 1.1rem; }
+@media (max-width: 760px) {
+  .hs-kop { margin-top: 2.2rem; padding-bottom: 1.6rem; } .hs-kop p { font-size: 1.15rem; }
+  .hs { grid-template-columns: minmax(0, 1fr); }
+  .hs nav { position: static; padding-top: 1.4rem; } .hs nav ol { columns: 2; column-gap: 1.5rem; } .hs nav a { padding: .45rem 0; }
+}

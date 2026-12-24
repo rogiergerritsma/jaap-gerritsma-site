@@ -31,9 +31,9 @@ NAV = [('/', 'Over Jaap'), ('/boeken/', 'Boeken'), ('/blog/', 'Blog'),
 
 # Boeken in volgorde van verschijnen (jaartallen uit de pagina "Over Jaap")
 BOEKEN = [
-    ('het-vliegende-laatje', 'Het vliegende laatje', '2001', 'Sprookjes'),
+    ('het-vliegende-laatje', 'Het vliegende laatje', '2002', 'Sprookjes'),
     ('bittere-maretak', 'Bittere maretak', '2009', 'Roman'),
-    ('opa-vertelt', 'Opa vertelt', '2015', 'Fantastische verhalen'),
+    ('opa-vertelt', 'Opa vertelt', '2014', 'Fantastische verhalen'),
     ('ontstemde-liefde', 'Ontstemde liefde', '2015', 'Roman'),
     ('klabbertoet', 'Klabbertoet', '2020', 'Roman'),
     ('ongedachte-belevenissen', 'Ongedachte belevenissen', '2022', 'Roman'),
@@ -232,6 +232,7 @@ radio_blok = f'''<section class="blok smal">
     <p class="meer"><a href="/in-de-media/">Meer in de media, ook over Ontstemde liefde</a></p>
   </div>
 </section>'''
+over_body = re.sub(r'(Het vliegende Laatje(?:&nbsp;|\s)*)\(\s*2001\)', r'\1(2002)', over_body)  # jaar volgens het boek
 home = f'''
 <section class="held">
   <div class="held-tekst">
@@ -241,6 +242,7 @@ home = f'''
   </div>
   {f'<img class="portret" src="{portret}" alt="Jaap Gerritsma">' if portret else ''}
 </section>
+{(HERE / 'leven_sectie.html').read_text(encoding='utf-8')}
 <article class="tekst">{over_body}</article>
 <section class="blok">
   <h2 class="sectie"><span class="label">Boeken</span></h2>
@@ -252,13 +254,21 @@ home = f'''
   <p class="meer"><a href="/blog/">Alle {len(posts)} verhalen en columns</a></p>
 </section>
 {radio_blok}'''
-write('/', layout('Over Jaap', home, '/', bodyclass='home'))
+CSS_SITE = '<link rel="stylesheet" href="/assets/site.css">'
+write('/', layout('Over Jaap', home, '/', bodyclass='home')
+      .replace(CSS_SITE, CSS_SITE + '\n<link rel="stylesheet" href="/assets/leven.css">', 1)
+      .replace('</body>', '<script src="/assets/leven.js"></script>\n</body>', 1))
 
 # ---------- boeken ----------
 write('/boeken/', layout('Boeken', f'''
 <header class="titel"><p class="label">Romans, sprookjes en verhalen</p><h1>Boeken</h1></header>
 {boeken_grid}
+<p class="meer tekst"><a href="/hoe-schrijft-de-schrijver/">Hoe schrijft de schrijver? Jaap over zijn manier van werken</a></p>
 <p class="meer tekst"><a href="/sprookjes/">Over de sprookjes</a></p>''', '/boeken/', 'De boeken van Jaap Gerritsma.'))
+SCHRIJVER = '/hoe-schrijft-de-schrijver/'
+write(SCHRIJVER, layout('Hoe schrijft de schrijver?', (HERE / 'schrijver_sectie.html').read_text(encoding='utf-8'), SCHRIJVER,
+                        'Jaap Gerritsma over zijn manier van schrijven: sigaren, afzondering, eerste zinnen en kritiek.')
+      .replace(CSS_SITE, CSS_SITE + '\n<link rel="stylesheet" href="/assets/schrijver.css">', 1))
 
 # ---------- blog ----------
 per_jaar = {}
@@ -362,7 +372,7 @@ exec((HERE / 'pbl_section.py').read_text(encoding='utf-8'))
 <header class="titel"><h1>Deze pagina bestaat niet meer</h1></header>
 <p>Misschien is het adres veranderd. Begin bij <a href="/">Over Jaap</a> of kijk in het <a href="/blog/">overzicht van alle verhalen</a>.</p>
 </article>''', '/404/'), encoding='utf-8')
-urls = ['/', '/boeken/', '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths
+urls = ['/', '/boeken/', SCHRIJVER, '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths
 (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                  + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
