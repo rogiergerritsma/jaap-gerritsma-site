@@ -14,7 +14,7 @@ REEKSEN = [
 column_paths = []
 
 # Lepra in Nigeria volgens de jaarregisters van Medisch Contact 1991 (46e jaargang) en 1992 (47e jaargang).
-# De teksten zelf moeten nog uit het archief komen; tot dan staan alleen titel en nummer in het overzicht.
+# Alleen gebruikt zolang columns_src/lepra-in-nigeria.json ontbreekt; de teksten staan sinds 24-12-2026 in dat bestand (OCR van de MC-pdf's).
 LEPRA = [('Prof. P', '36', '1991', 1048), ('Lagos', '41', '1991', 1202), ('Mrs. B', '42', '1991', 1257),
          ('Malaria', '44', '1991', 1328), ('Orde en tucht', '45', '1991', 1356), ('Zelfwerkzaamheid', '46', '1991', 1392),
          ('In de leprakliniek', '47', '1991', 1428), ('De dood voor de dood', '48', '1991', 1456),
@@ -28,7 +28,7 @@ TIJDLIJN = '''<section class="ontstaan columns-tijdlijn" aria-labelledby="tijdli
 <li><span class="wanneer">1986</span><div><h3>Naar Michigan</h3><p>Michigan State University vraagt Jaap als gasthoogleraar. Hij werkt mee aan een examen voor artsen in de spoedeisende geneeskunde. Medisch Contact vraagt hem om er columns over te schrijven.</p></div></li>
 <li class="groot"><span class="wanneer">1987</span><div><h3><a href="#uncle-sam-md">Uncle Sam MD</a></h3><p>Elke week een column, van januari tot juni: 24 stukken over Amerika, de geneeskunde en het onderwijs daar.</p></div></li>
 <li class="groot"><span class="wanneer">1988–1990</span><div><h3><a href="#meester-dokter">Meester Dokter</a></h3><p>Terug in Utrecht schrijft hij over de opleiding tot arts. De zestiende en laatste verschijnt op 12 januari 1990. Onder zijn eigen lijstje van deze columns schreef Jaap: ‘En toen ben ik vertrokken!’</p></div></li>
-<li class="groot"><span class="wanneer">1991–1992</span><div><h3><a href="#lepra-in-nigeria">Lepra in Nigeria</a></h3><p>Dertien columns uit Nigeria, waar hij helpt een opleiding op te zetten voor de bestrijding van lepra en tuberculose. Van ‘Prof. P’ tot de epiloog.</p></div></li>
+<li class="groot"><span class="wanneer">1991–1992</span><div><h3><a href="#lepra-in-nigeria">Lepra in Nigeria</a></h3><p>Dertien columns uit Nigeria, waar hij helpt een opleiding op te zetten voor de bestrijding van lepra en tuberculose. Van het eerste bezoek aan Lagos tot een tweede reis, bijna een jaar later.</p></div></li>
 <li class="groot"><span class="wanneer">1994–1996</span><div><h3><a href="#tjeb-de-gier">Tjeb de Gier</a></h3><p>Vanuit de London School of Hygiene and Tropical Medicine, onder een schuilnaam naar zijn zonen Tjebbo en Rogier.</p></div></li>
 </ol>
 </section>'''
@@ -80,9 +80,10 @@ def reeks_blok(reeks):
         column_paths.append(cols[i]['path'])
     lijst = ''.join(f'<li><a href="{c["path"]}"><span class="label">{html.escape(c["datum"])}</span>'
                     f'<span class="lijst-titel">{html.escape(c["titel"])}</span></a></li>' for c in cols)
+    download = (f'\n<p class="download"><a href="{UPLOADS}{reeks["zip"]}">Alle columns {html.escape(reeks["titel"])} als e-book (EPUB, zip-bestand)</a></p>'
+                if reeks['zip'] else '')
     return (kop + f' · {len(cols)} columns</p>\n<div class="inleiding">{d["intro"]}</div>\n'
-            f'<ul class="lijst columns-lijst">{lijst}</ul>\n'
-            f'<p class="download"><a href="{UPLOADS}{reeks["zip"]}">Alle columns {html.escape(reeks["titel"])} als e-book (EPUB, zip-bestand)</a></p>')
+            f'<ul class="lijst columns-lijst">{lijst}</ul>' + download)
 
 
 if COL_SRC.exists() and 'columns' in pages:
