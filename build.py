@@ -110,8 +110,9 @@ def kruimels(path):
         return [('/boeken/', 'Boeken')]
     if path.startswith('/opa-vertelt/'):
         return [('/boeken/', 'Boeken'), ('/opa-vertelt/', 'Opa vertelt')]
-    if path.startswith('/klabbertoet/'):
-        return [('/boeken/', 'Boeken'), ('/klabbertoet/', 'Klabbertoet')]
+    ouder = next((b for b in BOEKEN if path.startswith(f'/{b[0]}/')), None)
+    if ouder:
+        return [('/boeken/', 'Boeken'), (f'/{ouder[0]}/', ouder[1])]
     if path in ('/blog/', '/sprookjes/') or path.startswith('/verhalen/'):
         return [('/verhalen/', 'Verhalen')]
     if re.match(r'/\d{4}/', path):

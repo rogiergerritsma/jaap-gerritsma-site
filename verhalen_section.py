@@ -86,3 +86,20 @@ verhalen = f'''<header class="titel"><p class="label">Blog, sprookjes en verhale
 </ul>
 </div>'''
 write('/verhalen/', layout('Verhalen', verhalen, '/verhalen/', 'Verhalen en sprookjes van Jaap Gerritsma: zijn blog, korte verhalen, Mijnheer Sjattodo en meer.'))
+
+
+# Meerlingen in Nigeria: stuk over zijn ere ibeji-tweeling, geschreven voor een blad over meerlingen (bestand april 2011).
+MEERLINGEN = '/bittere-maretak/meerlingen-in-nigeria/'
+if (VERHAAL_SRC / 'meerlingen-in-nigeria.txt').exists():
+    alinea = [p.strip() for p in (VERHAAL_SRC / 'meerlingen-in-nigeria.txt').read_text(encoding='utf-8').split('\n\n') if p.strip()]
+    body = '\n'.join(f'<p>{html.escape(p)}</p>' for p in alinea)
+    doc = f'''<article class="tekst verhaal">
+<header class="titel"><p class="label">Over Bittere maretak · 2011</p><h1>Meerlingen in Nigeria</h1>
+<p class="bron">Jaap over de houten tweeling op zijn schoorsteen, geschreven voor een blad over meerlingen.</p></header>
+<figure><img src="/assets/tweeling-zaria.jpg" alt="Twee donkere houten beelden, een vrouw en een man, met hoge kappen en kralen om hun hals en polsen" width="1100" height="1320"></figure>
+{body}
+<p class="noot">Uit het archief van Jaap. Het bestand is van april 2011.</p>
+</article>
+<nav class="buren" aria-label="Bittere maretak"><a class="ouder" href="/bittere-maretak/"><span class="label">Het boek</span>Bittere maretak</a><span></span></nav>'''
+    write(MEERLINGEN, layout('Meerlingen in Nigeria', doc, MEERLINGEN, 'Jaap Gerritsma over zijn Nigeriaanse tweelingbeeldjes en de Yoruba-tweelingencultuur in Bittere maretak.'))
+    verhaal_paths.append(MEERLINGEN)
