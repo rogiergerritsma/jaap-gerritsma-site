@@ -1,0 +1,97 @@
+> Artsen in spe zien voor hun onderwijs wel wat in de computer. Voor veel leerstof die zij tijdens colleges of practica krijgen aangeboden zou, denken zij, even goed een computerprogramma kunnen worden ontwikkeld. Nadeel is wel dat het directe contact tussen studenten en docenten dan achteruitgaat, omdat de laatsten veel meer dan nu bezig zullen zijn met het maken van programma's in plaats van met college geven, en er is al zoveel in het onderwijs veranderd... Dr. J.G.M. Gerritsma (afdeling Onderzoek en Ontwikkeling van het Medisch Onderwijs RU Utrecht) en student-assistente M. Kuilboer deden een onderzoekje.
+
+Vrijwel elk artikel of boekje over computers begint met de zinsnede dat dit apparaat in opmars is of oprukt, ofwel dat het computertijdperk is ingetreden. Vooral de doorbraak van de microcomputer belooft het begin te zijn van veranderingen op velerlei terrein.
+
+Zo gaan computers ook op het gebied van de gezondheidszorg een steeds belangrijker rol spelen. Veel moderne diagnostiek is niet meer zonder de hulp van het apparaat te realiseren; denk aan de scintigrafie, de elektrocardiografie en de tomografie. In de administratie van de ziekenhuizen speelt de computer in toenemende mate een rol ten behoeve van de patiëntenregistratie en de financiële en economische organisatie.
+
+## Toepassing in onderwijs
+
+Volgens vele aankondigingen zal de computer ook het onderwijs niet onberoerd laten. Aan de universiteiten — op de lagere en middelbare scholen zijn reeds eerder forse schreden op dit pad gezet — neemt het gebruik van de computer voor onderwijskundige toepassingen toe. De beperkingen, opgelegd door moeilijk toegankelijke computertalen en ‘mainframe’ computersystemen, nemen af omdat er momenteel docentvriendelijke computersystemen zijn om cursussen te ontwikkelen op goedkope microcomputers. Vanuit onderwijskundige hoek is niet altijd onverdeeld enthousiast op de komst van computerprogramma’s gereageerd, omdat men vindt dat de ontwikkeling te veel door de zakelijke belangen van de industrie en te weinig door onderwijskundige motieven wordt gestuurd. Veel programmatuur is met enige hoon als ‘edutainments’ naar de kastplank verwezen.
+
+Ondanks de onderwijskundige kritiek is voor het medisch onderwijs een aantal computertoepassingen te noemen ten aanzien waarvan de verwachtingen hoger zijn gespannen. De computer kan als examinator optreden: in het geheugen wordt een groot aantal vragen over verschillende onderwerpen (meestal meerkeuzevragen) opgeslagen; de student kan zelf toetsen of hij de stof beheerst of legt aan de computer een examen af. De computer kan ook als simulator optreden, waarbij de student in de gelegenheid wordt gesteld ingeblikte patiëntenproblemen op te lossen. Naast ondersteuning van het onderwijs biedt de computer studenten meer algemene gebruiksmogelijkheden, zoals het werken met databestanden, tekstverwerken, enz.
+
+Hoe ervaren de studenten deze veranderingen in hun onderwijs en wat is hun mening over dergelijke toepassingen in het onderwijs? In het buitenland is hiernaar spaarzaam onderzoek verricht. Harvey en Wilson hebben in de Verenigde Staten en in Engeland de attitude van schoolkinderen (basis- en voortgezet onderwijs) ten opzichte van de microcomputer onderzocht<sup>2</sup>; zij vonden in beide landen een duidelijk positieve houding tegenover dit apparaat. Jongens en meisjes demonstreerden geen verschillende houding, hoewel dat wellicht op grond van klassieke rolmodellen zou mogen worden verwacht. Dat laatste was ook niet het geval in een studie van Salz c.s. onder eerstejaar studenten Medicijnen van de Duke University School of Medicine<sup>3</sup>: zowel mannelijke als vrouwelijke studenten bleken positief te staan tegenover het gebruik van de computer op allerlei terreinen; wat het onderwijs betreft waren de studenten de mening toegedaan dat computerondersteund onderwijs steeds belangrijker wordt. De studenten maakten zich geen zorgen over de negatieve invloed van computerapplicaties, sterker nog, zij waren van mening dat een toepassing van computers op grotere schaal de kwaliteit van de gezondheidszorg ten goede zal komen.
+
+## Een onderzoekje
+
+In een onderzoekje hebben wij derdejaars medisch studenten aan de Rijksuniversiteit Utrecht een vragenlijst voorgelegd om hun houding tegenover het toenemende gebruik van de computer in het onderwijs te peilen.
+
+### Opzet
+
+Wij hebben ons beperkt tot het computerondersteund onderwijs en de meer algemene aspecten van het informaticaonderwijs; de zeer specifieke toepassingen binnen de geneeskunde die wij eerder kort hebben aangeduid zijn buiten beschouwing gebleven.
+
+Uit de groep derdejaars werd zoveel mogelijk volgens het toeval een groep van zeventig studenten samengesteld, nadat de inleidende colleges in de medische informatica en onderzoekmethoden waren gegeven. Vijftig studenten vulden de vragenlijst volledig in. Bij het opstellen van de vragen zijn de onderwijsmogelijkheden in drie categorieën ingedeeld:
+
+1. onderwijs met behulp van computers (computerondersteund onderwijs; 11 vragen);
+
+2. onderwijs in het gebruik van computers (12 vragen); en
+
+3. de computer als ondersteuning voor de onderwijsadministratie (2 vragen).
+
+Bij de opstelling van de vragenlijst is gebruik gemaakt van de doelstellingen van de computerkundelessen op het Marnix College te Ede en de eindrapportage van het onderwijsstimuleringsproject ‘Computer assisted instruction in het medisch curriculum’ uit Nijmegen<sup>4, 5</sup>. Ten aanzien van het computerondersteund onderwijs (punt 1) waren de vragen weer in twee subgroepen onderverdeeld, namelijk naar de verwachting over een kwaliteitsverbetering van het onderwijs en over de computer als ‘change agent’ voor andere didactische werkvormen. Bij het onderwijs in het gebruik van de computer (punt 2) is een onderverdeling gemaakt in hoe de computer moet worden onderwezen en in wat meer in het algemeen met behulp van het apparaat kan worden geleerd.
+
+Op elke vraag of uitspraak konden de studenten hun mening scoren op een vijfpunts Lickertschaal (variërend van -2 tot +2). De scores werden berekend in gemiddelde scores en standaarddeviaties. Behalve hun mening over de verschillende onderwijskundige toepassingen is aan de studenten gevraagd hoeveel tijd ze aan het apparaat wilden doorbrengen voor studie en in welke mate bepaalde vakgebieden naar hun mening — het betreft dus de vakken waarin ze tot dat moment les hadden gekregen — in de vorm van computerprogramma’s zouden kunnen worden aangeboden.
+
+Voor alle vragen zijn de gegevens ook in dit onderzoek opgesplitst voor vrouwelijke en mannelijke studenten, aangezien werd verondersteld dat beide groepen verschillende uitkomsten te zien zouden geven.
+
+### Resultaten
+
+Voor een overzicht van de resultaten van het onderzoek met betrekking tot het computerondersteund onderwijs verwijzen we allereerst naar tabel 1.
+
+[[html]]<table class="mc-tabel"><caption>Tabel 1. Computerondersteund onderwijs.</caption><thead><tr><th></th><th>gemiddelde</th><th>standaarddeviatie</th></tr></thead><tbody><tr class="groep"><th colspan="3"><em>kwaliteitsverbetering</em></th></tr><tr><td>overhoren</td><td>+1,4</td><td>0,88</td></tr><tr><td>oefenen in klinisch denken</td><td>+1,2</td><td>0,75</td></tr><tr><td>examens afnemen</td><td>+0,3</td><td>1,3</td></tr><tr><td>kennis integreren</td><td>+1,1</td><td>0,94</td></tr><tr><td>efficiëntie</td><td>+0,5</td><td>1,1</td></tr><tr class="groep"><th colspan="3"><em>computer als positieve ‘change agent’</em> (1 oneens; 5 eens)</th></tr><tr><td>vermindering aantal colleges</td><td>0</td><td>1,1</td></tr><tr><td>minder studeren uit boeken e.d.</td><td>+0,2</td><td>1,2</td></tr><tr><td>positieve rolverschuiving docent</td><td>−0,8</td><td>1,1</td></tr><tr class="groep"><th colspan="3"><em>computer als negatieve ‘change agent’</em></th></tr><tr><td>minder contact met docenten</td><td>+1,2</td><td>0,6</td></tr><tr><td>dwang om logisch te denken</td><td>+0,2</td><td>1,3</td></tr><tr><td>computer als indoctrinerend medium</td><td>−0,6</td><td>1,4</td></tr></tbody></table>[[/html]]
+
+<em>Verbetering kwaliteit onderricht.</em> De studenten verwachten dat door het toenemende gebruik van computers de kwaliteit van het onderwijs op een aantal punten zal verbeteren. De computer kan goede diensten gaan bewijzen bij het overhoren van de stof, waarbij de computer over bepaalde vakken of onderdelen daarvan vragen stelt, bijvoorbeeld door middel van multiple-choicevragen of in een dialoogvorm. De computer wordt gezien als een goede ondersteuning om klinisch (medisch) te leren denken en beslissingen te nemen, waarbij de computer dan als simulator optreedt. Ook kan de computer volgens de studenten worden gebruikt als examinator. Zij hebben er bovendien enig vertrouwen in dat het onderwijs efficiënter wordt en de stof beter geïntegreerd.
+
+<em>Computer als ‘change agent’.</em> Het gebruik van de computer zal in de toekomst wellicht invloed hebben op de leeromgeving van de studenten. De constatering van veel onderwijsspecialisten dat het aantal college-uren zal afnemen en dat er tijd zal worden vrijgemaakt voor zelfstudie, zien de studenten niet rechtstreeks als een enorme verbetering, hetgeen ook kan worden gezegd over de gedachte dat het studeren uit boeken minder zal worden. De studenten verwachten wel dat het directe contact met de docenten zal afnemen. Op de vervolgvraag of ze dit een negatieve ontwikkeling vinden zijn de studenten zeer stellig: ‘zeer ongewenst’.
+
+Ook met de uitspraak dat een docent zich beter kan bezighouden met het ontwikkelen van computerprogramma’s dan met het voorbereiden van colleges (rolverschuiving), waardoor de kwaliteit van het onderwijs zal verbeteren, zijn de studenten het niet eens; in hun ogen is dit geen verbetering en kunnen de docenten beter doorgaan met het college-onderwijs.
+
+De studenten zijn, om het metaforisch uit te drukken, niet ‘bang’ dat de computer als het ware dwingt om strikt logisch over complexe problemen in de geneeskunde na te denken of dat door programma’s (onbewust) gedragsregels worden aangeleerd om in moeilijke medische situaties op een bepaalde manier te handelen zonder dat er genuanceerd over kan worden gediscussieerd.
+
+De resultaten van het onderzoek naar de mening van studenten over het onderwijs over computers (apparatuur en programmatuur) zijn weergegeven in tabel 2. Aan de studenten is de vraag voorgelegd op welke wijze het functioneren van de computer moet worden uitgelegd: in collegevorm of in de vorm van een practicum waarin de computer als het ware zichzelf uitlegt. De studenten blijken met betrekking tot de didactische aanpak een lichte voorkeur te hebben voor de situatie dat de computer de uitleg zelf verzorgt, hoewel dit velen onverschillig laat en een aantal de voorkeur geeft aan collegeonderwijs. Het leren bedienen van een computer zien de studenten als een essentieel onderdeel van het onderwijs. Lessen in hoe een computer eruit ziet, met name praktische en theoretische lessen in de elektronica, beschouwen zij daarbij niet als zinvol. Ook twijfelen zij aan het nut van computerspelletjes als aanzet om te leren met een computer om te gaan.
+
+[[html]]<table class="mc-tabel"><caption>Tabel 2. Onderwijs over computers.</caption><thead><tr><th></th><th>gemiddelde</th><th>standaarddeviatie</th></tr></thead><tbody><tr><td>zelfuitleg computer</td><td>+0,3</td><td>1,3</td></tr><tr><td>nut spelletjes</td><td>0</td><td>1,0</td></tr><tr><td>bediening</td><td>+1,2</td><td>0,9</td></tr><tr><td>anatomie computer</td><td>−0,3</td><td>1,3</td></tr><tr><td>praktische elektronica</td><td>−0,9</td><td>1,1</td></tr><tr><td>theoretische elektronica</td><td>−0,7</td><td>1,1</td></tr><tr class="groep"><th colspan="3"><em>algemeen onderricht</em></th></tr><tr><td>leren programmeren</td><td>+0,7</td><td>1,3</td></tr><tr><td>dataverwerking</td><td>+1,1</td><td>0,9</td></tr><tr><td>tekstverwerking</td><td>+1,0</td><td>1,0</td></tr><tr><td>soort programmeertalen</td><td>+0,4</td><td>1,5</td></tr><tr><td>voorlichting soort computers</td><td>+0,3</td><td>1,4</td></tr><tr><td>discussie over toepassingen</td><td>+0,2</td><td>1,2</td></tr><tr class="groep"><th colspan="3"><em>administratie</em> (1 oneens; 5 eens)</th></tr><tr><td>verbetering organisatie/administratie</td><td>+0,3</td><td>1,2</td></tr><tr><td>bedreiging privacy</td><td>+0,6</td><td>1,2</td></tr></tbody></table>[[/html]]
+
+<em>Algemeen onderricht.</em> Wat moet er wél worden geleerd over de computer? Redelijk belangrijk vinden de studenten het leren programmeren, gegevens bewerken en tekstverwerken. Voorlichting over soorten computers en programmeertalen zouden zij op prijs stellen. Het onderwijs zou de gelegenheid moeten bieden te discussiëren over de positieve en negatieve kanten van het gebruik van computers.
+
+<em>Administratie.</em> Met betrekking tot het gebruik van computers voor de administratie van studentengegevens verwachten de studenten weliswaar een verbetering maar zij spreken eveneens uit dat daar een zekere bedreiging vanuit gaat voor hun privacy.
+
+### Tijdsbesteding
+
+In het onderzoek hebben de studenten zich ook uitgesproken over het aantal uren dat zij aan een computer willen doorbrengen. Hierin zijn grote verschillen te constateren; zie de <em>figuur</em>. Uit deze figuur blijkt dat de grootste voorkeur uitgaat naar 4-8 uur per week onderwijs per computer. Een beduidend aantal studenten (30,4%) vindt dat nog aan de lage kant en wil elke dag tenminste 2 uur aan het apparaat doorbrengen.
+
+[[fig studenten-en-computers-3.png | Figuur. Tijdsbesteding: hoeveel uur per week de studenten aan de computer willen besteden.]]
+
+### Automatisering onderwijs
+
+De studenten hebben een schatting gemaakt (in een percentage uitgedrukt) van het deel college- en practicaonderwijs dat zij vervangbaar achten door onderwijs door middel van de computer. De vakken waarvoor ze dit deden vormen een selectie uit het onderwijs dat zij de eerste drie jaar hebben gehad, te weten: chemie, anatomie, histologie (patho)fysiologie, (basis)pathologie, besmettingsleer, huisartsgeneeskunde, farmacologie, medische ethiek, interview- en gesprekstraining, psychiatrie en neurologie. Voor de colleges hiervan wordt een ‘inblik’percentage van 25% tot 60% aangegeven. Opvallend is dat zelfs (gedeelten van) de ‘minder exacte’ vakken, zoals psychiatrie, communicatie- en interviewtraining en medische ethiek, volgens de studenten toch in de vorm van een computerprogramma kunnen worden aangeboden. Zoals misschien was te verwachten vinden studenten dat vakken als farmacologie, chemie en histologie in hoge mate kunnen worden geautomatiseerd in computerondersteunde lesprogramma’s. Farmacologie springt er hierbij uit met het hoogste vervangingspercentage: 60%. Bij de practica is de variatiebreedte 10%-35%; koploper hierbij is chemie, neurologisch onderzoek scoort het laagst.
+
+### Vrouwelijke en mannelijke studenten
+
+Om na te gaan in hoeverre er een verschil tussen de meningen van vrouwelijke en mannelijke studenten bestaat waar het gaat over de computer, is tussen de antwoorden van beide groepen een onderscheid gemaakt. Over het algemeen blijkt er geen verschil in opvatting te bestaan. Op drie vragen werd wel een significant verschil aangetroffen, namelijk kennisintegratie (t = 2,36; p < 0,05), rolverschuiving van de docent (t = 2,14; p < 0,05), en vervangingspercentage colleges farmacologie (t = 2,42 p < 0,05). Deze verschillen zijn theoretisch niet interessant te noemen, aangezien in het eerste geval vrouwen nog sterker dan mannen geloven dat kennis door middel van de computer kan worden geïntegreerd, hoewel de mannelijke studenten er eveneens van overtuigd zijn dat het onderwijs op deze wijze kan worden verbeterd. Hetzelfde kan worden geconstateerd met betrekking tot de rolverschuiving van docenten. Vrouwen zijn nog meer dan hun mannelijke partners van mening dat het onderwijs er niet op vooruitgaat als docenten vaker programma’s voor computers gaan maken in plaats van college te geven. Bij het vervangingspercentage van het farmacologiecollege vonden mannelijke studenten dat de colleges in nog grotere mate door computerprogramma's zijn te vervangen.
+
+## Discussie
+
+Indien we de resultaten van ons onderzoek naar de mening van studenten over computers bekijken, valt het in de eerste plaats op dat studenten kennelijk redelijk positieve verwachtingen hebben van de mogelijkheden van de computer wanneer het erom gaat de kwaliteit van het onderwijs te verbeteren; het merendeel blijkt dan ook bereid te zijn in een onderwijsperiode zo’n 4-8 uur per week achter de machine plaats te nemen om lesprogramma's te volgen.
+
+Wat de studenten betreft kunnen er lesprogramma’s worden ontwikkeld: veel collegestof en practicaonderwijs kan naar hun stellige overtuiging worden aangeboden in de vorm van computerprogramma’s; zelfs onderdelen van de psychiatrie en medische psychologie, zoals communicatie- en interviewtraining, komen tot op zekere hoogte volgens de studenten voor inblikken in aanmerking. (Wellicht dachten ze aan Weizenbaums programma Eliza. Diens computer reageerde als een Rogeriaanse psychiater. Op een dag vroeg zijn secretaresse hem de kamer te verlaten: de computer werd nu wel heel erg intiem ...)
+
+Aan de andere kant zijn de studenten, hoewel optimistisch, het niet zonder meer eens met uitspraken als zou de ontwikkeling op het terrein van de computerkunde duidelijk een verbetering inhouden. Zij verwachten door de opmars van de computer minder contact met hun docenten te zullen hebben en vinden dat ongewenst.
+
+Een mogelijke verklaring voor deze ‘tegenspraak’ zou kunnen zijn dat de studenten, hoewel optimistisch, toch enigermate benauwd zijn voor veranderingen in het onderwijs omdat er de laatste jaren al zoveel in het onderwijs is veranderd in het kader van de tweefasenstructuur.
+
+Met betrekking tot het onderwijs in de toepassingen van de computer springen de volgende twee zaken in het oog: studenten vinden alleen het leren bedienen van het apparaat echt belangrijk; eventuele praktische en theoretische lessen in elektronica achten zij niet van belang. Algemeen informaticaonderwijs achten ze over het geheel genomen nuttig. Ook wordt verwacht dat de organisatie en administratie van het onderwijs zal verbeteren, hoewel het privacyprobleem daarbij wel als een zekere bedreiging wordt gezien.
+
+Evenals uit de eerder genoemde Amerikaanse onderzoeken is gebleken, bestaat er geen verschil tussen de meningen van mannelijke en vrouwelijke medisch studenten over het item ‘computer’. De verschillen die wij op drie onderdelen hebben gevonden kunnen aan het toeval te wijten zijn en hebben bovendien geen theoretische betekenis.
+
+## Literatuur
+
+1. Will home-computers transform schools? Science 1984, 225.
+
+2. Harvey TJ, Wilson B. Gender differences in attitudes towards microcomputers shown by primary and secondary school pupils. Br J Educ Technol 1985; 16: 183-98.
+
+3. Saltz CC, Saltz J, Rabkin M. Perceptions and Knowledge of medical students regarding computer applications in medicine. Journal of Medical Education 1985; 60: 726-8.
+
+4. Beck E van. Twee jaar pocketcomputers op het Marnix College. Computers op school 1984; 6: 4-9.
+
+5. Thoben A, Hermans L. Eindrapportage Onderwijsstimuleringsproject ‘Computer Assisted Instruction in het Medisch Onderwijs’. Katholieke Universiteit Nijmegen, 1982.

@@ -135,7 +135,8 @@ def kruimel_html(path, title):
     li = ''.join(f'<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">'
                  f'<a itemprop="item" href="{h}"><span itemprop="name">{html.escape(t)}</span></a>'
                  f'<meta itemprop="position" content="{i + 1}"></li>' for i, (h, t) in enumerate(ks))
-    li += f'<li aria-current="page">{html.escape(title)}</li>'
+    kort = title.split('. ')[0] if len(title) > 40 and '. ' in title else title
+    li += f'<li aria-current="page">{html.escape(kort)}</li>'
     return (f'<nav class="kruimel" aria-label="Kruimelpad"><ol itemscope itemtype="https://schema.org/BreadcrumbList">'
             f'{li}</ol></nav>\n')
 
@@ -420,6 +421,9 @@ def met_klabbertoet(page):
     return page.replace(css, css + ''.join(f'\n<link rel="stylesheet" href="/assets/{n}.css">' for n in ('tijdlijn', 'klabbertoet')), 1)
 
 
+# ---------- artikelen Medisch Contact (BG-77) ----------
+exec((HERE / 'artikelen_section.py').read_text(encoding='utf-8'))
+
 # ---------- columns Medisch Contact (eigen pagina per column) ----------
 exec((HERE / 'columns_section.py').read_text(encoding='utf-8'))
 
@@ -466,7 +470,7 @@ exec((HERE / 'pbl_section.py').read_text(encoding='utf-8'))
 <header class="titel"><h1>Deze pagina bestaat niet meer</h1></header>
 <p>Misschien is het adres veranderd. Begin bij <a href="/">Over Jaap</a> of kijk in het <a href="/blog/">overzicht van alle verhalen</a>.</p>
 </article>''', '/404/'), encoding='utf-8')
-urls = ['/', '/boeken/', SCHRIJVER, '/verhalen/', '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths
+urls = ['/', '/boeken/', SCHRIJVER, '/verhalen/', '/blog/'] + [p['path'] for p in pages.values()] + [p['path'] for p in posts] + pbl_paths + column_paths + artikel_paths
 (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                  + ''.join(f'<url><loc>{BASE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')

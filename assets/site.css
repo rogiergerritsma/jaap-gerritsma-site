@@ -294,3 +294,22 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .tekst figure.studio figcaption { text-align: left; }
 @media (hover: hover) { .radiospeler .grootspeel:hover { background: var(--inkt); } }
 @media (max-width: 560px) { .radiospeler .breed { display: none; } }
+
+/* artikelen Medisch Contact (BG-77) */
+.artikel .lead { font-size: 1.15rem; font-style: italic; color: var(--inkt-zacht); margin-bottom: 1.6em; }
+.artikel h3 { font-size: 1.15rem; margin: 1.6em 0 .4em; }
+.artikel .kader { background: #EFEADF; padding: 1.2rem 1.4rem .4rem; margin: 2rem 0; border-radius: 4px; font-size: .95rem; }
+.artikel .kader .label { margin-bottom: .7rem; }
+.artikel .mc-figuur img { mix-blend-mode: multiply; }
+.artikel .mc-tabel { width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: .92rem; }
+.artikel .mc-tabel caption { text-align: left; font-style: italic; margin-bottom: .6rem; }
+.artikel .mc-tabel th, .artikel .mc-tabel td { padding: .35rem .4rem; border-bottom: 1px solid var(--lijn); text-align: right; font-weight: 400; }
+.artikel .mc-tabel th:first-child, .artikel .mc-tabel td:first-child { text-align: left; }
+.artikel .mc-tabel thead th { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--inkt-zacht); }
+.artikel .mc-tabel tr.groep th { text-align: left; padding-top: 1rem; }
+.artikel .mc-tabel td:not(:first-child) { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.artikel .literatuur { font-size: .88rem; padding-left: 1.6rem; }
+.artikel .literatuur li { margin-bottom: .45rem; }
+.artikel .noot { font-size: .85rem; color: var(--inkt-zacht); border-top: 1px solid var(--lijn); padding-top: 1rem; margin-top: 2.5rem; }
+.tekst sup { line-height: 0; font-size: .68em; }
+.artikel .kader p { margin: 0 0 .55em; }

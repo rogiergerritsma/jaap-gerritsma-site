@@ -1,0 +1,183 @@
+> De computer rukt op. Pluis of niet pluis, ook ons onderwijs krijgt er — automatisch — mee te maken: informatica, ondersteuning leerprocessen. Dr. J.G.M. Gerritsma van de afdeling Onderzoek en Ontwikkeling van het Medisch Onderwijs aan de RU Utrecht bekeek de onderwijsprogramma’s op het laatste gebied op hun didactische waarde. Vooral van computergestuurde simulaties en expertsystemen lijken we nog veel te mogen verwachten, concludeert hij. Toch zal er nog heel wat op moeten worden gestudeerd; het is bijvoorbeeld de vraag of andere dan redelijk eenvoudige medische problemen zich ook in computeralgoritmen en heuristieken laten programmeren.
+
+U betaalt ongeveer f 25,— exclusief afleveringskosten en komt daarmee in het bezit van een Rolls Royce met een motorvermogen van 45.000 PK, die ongeveer 3.000.000 km per liter rijdt. Dit opmerkelijke koopje werd ons aangeboden in het jaarboek Computers in Education<sup>1</sup> met de strekking dat het ons deel had kunnen zijn, ware het dat de autoindustrie een even grote evolutie had ondergaan als de computerindustrie.
+
+## Elektronische Renaissance
+
+Hoewel het mogelijke bezit van een Rolls mij persoonlijk zeer weldadig aandoet, is het vermoedelijke doel van de analogie toch meer de lezer versteld te doen staan van de mogelijkheden van de computer. Deze automaat gaat het maken op velerlei terreinen. Ook voor het onderwijs rijst de vraag of de elektronica onze vertrouwde didactische werkvormen de komende jaren radicaal zal doen veranderen. Sommige onderwijsspecialisten — maar ook politici en industriëlen — doen het inderdaad voorkomen alsof we op het punt staan een soort nirwana te betreden waar we jaren naar hebben uitgezien; geen zee gaat hun te hoog om aan te kondigen dat de micro-elektronica ons naar het beloofde land voert en hun troetelwoorden als ‘personal’ en ‘home-computer’ suggeren duidelijk dat ze deel van onszelf dient te worden.
+
+Op zich een opmerkelijke houding, zeker als we nog eens terugblikken op de jaren zestig. De studentenrevoltes van destijds waren erop gericht niet alleen de — naar de mening van die studenten — autoritaire structuren af te breken, maar vooral ook het onderwijs te humaniseren. Juist in deze merkwaardige periode werd veel verzet gepleegd tegen de overheersende rol van de technologie en bureaucratie. Het grote voorbeeld in die dagen was de Amerikaanse socioloog-filosoof Herbert Marcuse<sup>2</sup>, die in zijn boek ‘One dimensional Man’ fors stelling nam tegen de door hem gesignaleerde ontwikkeling dat de mens in toenemende mate ondergeschikt raakt aan een vertechnologiseerde samenleving; het verlies van individuele meningsuiting en vrijheid zou de tol zijn die we moeten betalen als we de technologie over ons heen laten komen. Moreno ging in een nog eerder stadium zelfs zo ver in zijn sombere toekomstvisie dat hij de ontwikkeling van de elektronica vergeleek met de evolutie van een dinosaurus<sup>3</sup>: de dinosaurus ging ten onder omdat hij de macht van zijn organisme verder uitbreidde dan nuttig voor hem was; de mens zou wel eens ten onder kunnen gaan doordat hij de macht van zijn organisme verkleint door robots te fabriceren die hij niet meer onder controle kan houden.
+
+Een fraaier voorbeeld van een dialectische beweging is momenteel nauwelijks aan te geven. Het cultuurpessimisme uit de inmiddels stoffig geworden archieven doet exuberant aan. Momenteel hebben we geen behoefte aan zwartkijkers. Op grond van allerlei motieven is er ons alles aan gelegen deze wonderen der techniek te canoniseren. De uitingen van de kritische filosofen zijn niet langer vilein. Als je op de een of andere manier nog niet oog in oog hebt gestaan met het chip panacee, dan ben je eigenlijk al ongeschikt om te leven in de ons in het vooruitzicht gestelde elektronische Renaissance, geleid door de ‘fine fleur’ der informatici.
+
+De verleiding is erg groot over deze ‘Umwertung der Werten’ door te filosoferen. Ik doe dat niet, maar ga me richten op de vraag of het inderdaad zo is dat de toepassing van de computer de kwaliteit van het medisch onderwijs zal verbeteren. De regering gedraagt zich — een beetje ongebruikelijk heden ten dage — als een ‘great spender’ als het gaat om computertoepassingen, maar berusten de begeleidende teksten van adviescolleges, zoals: ‘We mogen niet achterblijven, we missen anders de boot’, doorgaans niet meer op economische of prestigieuze overwegingen dan op doorwrochte ideeën over verbeteringen?
+
+## Didactische reikwijdte
+
+Het is zinnig onderscheid te maken tussen enerzijds onderwijs in mogelijkheden en toepassingen van de computers en anderzijds onderwijs met behulp van computers. In het eerste geval hebben we het over het vakgebied informatica, in het tweede geval mag een computer leerprocessen ondersteunen en gaat het om een onderwijskundige zaak, of, zoals de decaan van de medische faculteit in Utrecht, Prof. Dr. F. Schwarz, het een beetje badinerend maar toch treffend uitdrukte, om ‘de computer als een elektronisch krijtje’.
+
+Informatici zijn dus vooral mensen die verstand hebben van het innerlijk van een computer en over de mogelijkheden om allerlei activiteiten te automatiseren. We komen de prestaties van deze computerdeskundigen dagelijks tegen. Als je een spoorkaartje koopt, dan verzorgt de computer het kaartje volgens wens, plaats van bestemming, halfgeld, etc. Computers worden op alle terreinen ingeschakeld, ze zijn niet meer uit ziekenhuizen weg te denken, waar ze behulpzaam zijn bij de opslag en het terugvinden van gegevens van patiënten en voor de organisatorische en administratieve ondersteuning<sup>4</sup>. Ze doen tegenwoordig zelfs dienst om na te gaan wanneer de zeug ‘tochtig’ is teneinde de beer op het geëigende moment op zijn plaats van bestemming te brengen.
+
+Dergelijke automatiseringsprocessen vereisen dus minimaal de nodige kennis van het gebruik van computers en elektronica.
+
+Bij onderwijs met behulp van computers is kennis van informatica van ondergeschikt belang. Het gaat bij deze toepassingen vooral om de vraag welke onderwijsdoelen je wilt bereiken en welke onderwijskundige principes er nodig zijn om dit te bereiken. Dergelijke programma’s zijn te schrijven met behulp van auteurssystemen, computertalen die leken, onbekend als ze zijn met algemene programmeertalen, in staat stellen lesprogramma’s te ontwikkelen.
+
+Een overgangsgebied tussen de informatica en het computerondersteund onderwijs is het door de computer georganiseerde onderwijs, waarbij de computer (vergelijk ziekenhuisinformatiesystemen) administratieve functies van het onderwijs ondersteunt, onder meer met gegevens over studenten, leermiddelen, roostergegevens en de gegevens en bewerkingen van toetsen en evaluaties. De onderwijsprogramma’s van computerondersteund onderwijs zijn als volgt te typeren:
+
+## Computer als drilmeester
+
+In deze programma's krijgt de student een aantal meestal in moeilijkheidsgraad opklimmende vragen over een onderwerp voorgelegd, die hij of zij moet beantwoorden. De computer geeft een bevestiging als het antwoord juist is en verbetert onjuiste antwoorden. Deze programma's lenen zich goed voor spellingsoefeningen of het vervoegen van werkwoorden in een vreemde taal. Jansen geeft als voorbeeld hiervan<sup>5</sup>:
+
+>> Computeropdracht: Zoek in deze zin drie spelfouten. Typ die woorden daarna foutloos in: Toen de hyacint bloei de kweinde de clievia weg.
+
+Bij dit soort oefeningen geeft de computer dus direct ‘feed back’ en wordt de leerling of student door de leerstof heen gegidst. Dergelijke oefeningen treft men ook in het medisch onderwijs. Een voorbeeld hiervan geeft Gulmans<sup>6</sup>; in dit voorbeeld wordt de computer gebruikt als instructiemedium voor het leren van medische begrippen door paramedisch personeel.
+
+## Computer als tutor of Socrates
+
+In deze programma’s gaat de computer een meer of minder gestructureerde dialoog met de student aan. Bij de gewone tutoriële dialoog is er doorgaans niet veel vrijheid in de mogelijkheden om antwoorden te geven en zeker niet om dat in eigen woorden te doen, omdat de computer er dan mee stopt. Bij de socratische dialoog kan de student in principe wel vrij antwoorden, maar er worden dan wel hoge eisen gesteld aan de programmering en theoretische fundering van de lessen en die behoren tot de zeldzaamheden<sup>7</sup>. Deze programma’s zijn niet zozeer gericht op het verwerven van kennis, maar meer op het verkrijgen van inzicht in wat complexere vraagstukken door gerichte vraagstelling van de computerdocent. Een voorbeeld van een dialoog in de geneeskunde is het Leidse programma<sup>8</sup>, waarin medische studenten kennis van basisvakken met klinische vakken kunnen trachten te integreren. Zij krijgen hiertoe een casus aangeboden. Een voorbeeld: Een meisje is van haar step gevallen en heeft mogelijk haar arm gebroken. Haar huisarts stelt een therapie in. Hij behandelt haar met een drukverband. Over die casus wordt dan een stelling geponeerd, bijvoorbeeld: op onjuiste gronden heeft de huisarts de diagnose ‘Greenstick-fractuur van de radius’ gesteld en hij gaf daarvoor een inadequate therapie. De student moet deze stelling bestuderen. Indien nodig, kan hij meer informatie vragen over anatomie, celbiologie, heelkunde, etc. Als hij de juiste vragen kiest, ‘zegt’ de computer of de vraag relevant is en waarom. Uiteindelijk is het dus de bedoeling dat de student over de stelling een oordeel uitspreekt.
+
+## Computer als examinator
+
+Een docent kan in het geheugen van een computer grote aantallen vragen over verschillende onderwerpen (meestal meerkeuzevragen) opslaan. Naar believen kan de computer dan de student een toets over een onderwerp voorleggen en beoordelen of zijn of haar kennis van dat onderwerp voldoende of onvoldoende is. Als de computer precies bijhoudt waar de studenten de meeste fouten maken, kan hij eveneens belangrijke informatie geven over de kwaliteit van het onderwijs of de moeilijkheidsgraad van de stof, kortom, informatie voor de onderwijsorganisatie.
+
+De vragen worden in het geheugen van de computer opgeslagen in de vorm van een itembank. Ze zijn voorzien van labels, die het onderwerp, de moeilijkheidsgraad en dergelijke vermelden. De computer kan ‘at random’ een examen samenstellen, waarbij hij rekening houdt met een zekere verdeling over de diverse onderwerpen. Zo’n systeem, dat ook gebruikt wordt door de National Board of Medical Examiners in de Verenigde Staten<sup>9</sup>, is in Nederland in Leiden ontwikkeld voor de inwendige geneeskunde<sup>10, 11</sup>.
+
+## Computer als simulator
+
+De computer kan de student een namaakwerkelijkheid aanbieden, bijvoorbeeld om patiënten- of praktijkproblemen op te lossen. Voor de geneeskunde zijn twee soorten simulaties interessant: de symbolische modellen en de verbale modellen.
+
+In symbolische modellen wordt aan bepaalde systemen van het menselijk lichaam, bijvoorbeeld fysiologische systemen, een wiskundige waarde toegekend. Een voorbeeld hiervan is het programma AORTAR, dat het Windketel-model van de aorta en de grote slagader beschrijft. Het doel van dit model is een verklaring te geven van de vorm van de drukgolf in de grote arteriën als functie van de pompwerking van het hart en de weerstand en elasticiteit van het vaatstelsel. Dit model bestaat uit een aantal wiskundige vergelijkingen; studenten kunnen de gevolgen simuleren door de relaties, bijvoorbeeld de elasticiteit van de arteriën, in het model te veranderen. Een ander voorbeeld is het computermodel HUMAN van Tom Coleman<sup>13</sup>, waarin zo’n 27 fysiologische functies en therapieën zijn opgenomen, zoals arbeid, farmacologie, voeding, hormonen, etc.
+
+In de verbale modellen, voor een belangrijk gedeelte geënt op schriftelijke simulaties, krijgt de student een patiëntenprobleem aangeboden en moet hij vragen stellen en onderzoek doen. Deze programma's volgen in grote trekken de werkwijze van een arts die een patiënt onderzoekt. De computer beschrijft een patiëntenprobleem waarna een ‘menukaart’ voor een anamnese, lichamelijk onderzoek of beleid wordt getoond. Bij elk onderdeel van het menu biedt de computer een groot aantal keuzemogelijkheden om gegevens te verzamelen. De docent kan de computer zo programmeren dat elke keuze van een beoordeling wordt voorzien, zodat de student achteraf zijn prestaties ziet geëvalueerd<sup>14, 15</sup>.
+
+## Computer als expert
+
+Het is minder gebruikelijk expertsystemen waarbij de computer probeert intelligent te handelen op te nemen in het rijtje onderwijskundige toepassingen. Strikt genomen is dit ook onjuist, omdat het doel van deze programma’s is problemen te diagnostiseren en adviezen voor oplossingen te geven. Toch kunnen ze een niet geringe educatieve waarde hebben, omdat via een ‘justifier’ de computer kan worden uitgenodigd uit te leggen waarom het apparaat bepaalde beslissingen neemt<sup>16</sup>.
+
+Op het ogenblik wordt veel onderzoek gedaan naar de computer als expert, onderzoek dat ligt op het terrein van de artificiële intelligentie en dat zich bezighoudt met de vraag in hoeverre intelligente processen van de mens te vervangen zijn door elektronische processen bij een computer. Onlangs is in West-Duitsland een Expertsysteem Auto gepresenteerd, dat in staat moet worden geacht motorstoringen te diagnostiseren en adviezen te geven om dergelijke storingen op te heffen. De gebruiker krijgt van de computer bijvoorbeeld de vraag voorgelegd: ‘Branden de lampen?’ Indien hij ‘Ja’ intypt, concludeert de deductiemachine dat delen van het elektrische circuit in orde zijn en richt ze de aandacht op andere zaken.
+
+Ook in de geneeskunde zijn dergelijke systemen ontwikkeld. Aanvankelijk waren de symbolische modellen — in principe kunnen we bij expertsystemen evenals bij simulatiemodellen een onderscheid tussen symbolische en verbale modellen maken — het meest succesvol. Met deze computerprogramma’s, die veelal gebruik maken van het theorema van Bayes, kunnen diagnoses met een zekere mate van waarschijnlijkheid worden voorspeld.
+
+De betrokkenheid van de medici bij deze programma’s met ingewikkelde mathematische structuren blijft meestal gering. In een aantal gevallen gaat het in de discussies meer om een wedloopje wie nu het beste de diagnose kan stellen: de arts of de computer. De waarde voor de opleiding blijft beperkt, met uitzondering van het nut dat studie van het theorema misschien heeft voor het inzicht in waarschijnlijkheden in de diagnostiek en het nemen van beleidsbeslissingen.
+
+De expertsystemen die proberen de (logische) denkwijze van een arts te volgen (interactief door het stellen van vragen) bieden daarentegen interessantere mogelijkheden voor het onderwijs. Dergelijke systemen kunnen worden geconsulteerd door een arts, maar — wellicht nog belangrijker — de computer kan, zoals eerder is opgemerkt, ook uitleggen en verklaren waarom bepaalde beslissingen zouden kunnen worden genomen. Het zijn derhalve geen ‘black-boxes’, zoals de symbolische modellen, die slechts door ijverige rekenaars op hun innerlijke merites kunnen worden doorgrond.
+
+Een mooi voorbeeld van een dergelijke explicatie toont het systeem Mycin<sup>17</sup>, een therapeutisch consultatieprogramma dat ervan uitgaat dat de arts de effectiefste combinatie van antibiotica om een infectie te behandelen wil bepalen. Het programma stelt eerst allerlei vragen om de informatie te krijgen die het nodig heeft om de beschikbare regels toe te passen. Na een korte anamnese stelt Mycin de vraag of de patiënt ernstig verbrand is. De arts vraagt nu echter tekst en uitleg die hij dan ook krijgt, getuige de volgende opgave:
+
+[[fig computer-als-deus-ex-machina-1.png | De uitleg van Mycin, zoals afgedrukt in Medisch Contact.]]
+
+Het kan dus van grote educatieve waarde zijn als de computer op deze wijze zijn logische spelregels kenbaar maakt: het stelt de arts in de gelegenheid zijn eigen overwegingen te spiegelen aan de geprogrammeerde inzichten van zijn elektronische pendant.
+
+## Leermachines en computers
+
+De onderwijsprincipes van computerondersteund onderwijs (we laten de expertsystemen even buiten beschouwing) zijn eigenlijk niet nieuw; de computer maakt het mogelijk deze principes in de praktijk te brengen.
+
+De onderwijsfilosofie borduurt voor een belangrijk gedeelte voort op de ideeën van geprogrammeerde instructie die in de jaren vijftig vooral bekendheid hebben gekregen door het werk van de psycholoog Skinner<sup>18</sup>. Skinner deed experimenten met ratten en doolhoven en werkte met principes als straf en beloning, ofwel met conditioneringstheorieën. Een aantal van zijn ideeën is in het computerondersteunde onderwijs uitgewerkt. Het onderwijsdoel is zeer duidelijk omschreven; de student moet onmiddellijk ‘feed-back’ krijgen op z’n verrichtingen. Andere belangrijke principes zijn de logische structurering van de leerstof, de opsplitsing van de stof in overzienbare relatief zelfstandige eenheden en vooral het individueel en in het eigen tempo bezig kunnen zijn.
+
+Skinner en zijn volgelingen probeerden deze ideeën destijds uit te werken door leermachines te bouwen, die echter nooit een groot succes zijn geworden. Ook in Utrecht hebben we in de medische faculteit in 1970 en enkele jaren daarna gewerkt met leercabines voor het fysiologie-onderwijs; hele delen van het onderwijs werden ingeblikt in band-dia-series, die in de houten cabines konden worden bestudeerd. Ze hebben het er niet lang uitgehouden, aangezien de technische storingen en ongemakken veelal de boventoon gingen voeren. Enkele van deze historische apparaten kunnen nog slechts worden bewonderd in de kelder van de afdeling Fysiologie.
+
+De computer biedt méér mogelijkheden, niet in de laatste plaats omdat hij behoorlijk betrouwbaar blijkt te zijn. Vooral de verschuiving van ‘practice and drill’-programma’s — de woorden stammen duidelijk uit de tijd van de geprogrammeerde instructie — naar de simulatiemethodieken en expertsystemen maakt de onderwijskundige toepassingen een stuk aantrekkelijker, zeker als de docent met behulp van auteurssystemen zijn schrik voor het programmeren kan overwinnen.
+
+## Auteurssystemen
+
+Niet elke docent of onderwijsspecialist is zo begenadigd een computer met hogere programmeertalen als Fortran, Mumps en Pascal te kunnen bedienen.
+
+Om docenten nu zoveel mogelijk te bevrijden van deze vaak blokkerende remming om computerondersteund onderwijs in te voeren, zijn auteurssystemen ontwikeld — gebaseerd op programmeertalen — die de leek verlossen van de noodzaak steeds terugkerende routines te herschrijven. Hierbij kan soms gebruik worden gemaakt van voorgedrukte formulieren, waar men op verzoek op de juiste plaats de informatie invult. Voor eenvoudige simulaties is bijvoorbeeld in Leiden het POP-systeem ontwikkeld<sup>19</sup>; in Twente werkt men met TAIGA<sup>20</sup>, waarin het eerder genoemde programma van medische begrippen voor paramedisch personeel is geschreven, in Rotterdam met CALOP<sup>21, 22</sup>, terwijl we in Utrecht op het ogenblik bezig zijn TOPAZ, dat reeds met succes is beproefd om het statistiekonderwijs te computeriseren<sup>23</sup>, te testen voor de ontwikkeling van neurologische patiëntensimulaties. De fraaie acroniemen zijn doorgaans samenvoegingen; ‘POP’ staat bijvoorbeeld voor ‘probleem oplos programma’. De voornaamste programmataal voor expertsystemen is LISP, dat zeer geschikt is om flexibele programma’s voor het manipuleren van geabstraheerde gegevens te maken. Ook bij expertsystemen streeft men naar skeletprogramma’s om ontwerpers het leed te besparen steeds van de grond af te moeten beginnen<sup>16</sup>.
+
+De ontwikkeling van auteurssystemen en skeletprogramma’s is voor het onderwijs (en andere toepassingsgebieden) zeer belangrijk. Het is echter niet eenvoudig tot een verantwoorde keuze uit de verschillende mogelijkheden te komen, aangezien een docent eerst precies moet bepalen wat voor hem of haar belangrijk is. Als een docent zich kan vinden in de onderwijskundige mogelijkheden van dergelijke systemen, zijn ze zeer dienstbaar. Is dat niet het geval, dan werkt het systeem al gauw als een keursje en levert het, ondanks fraaie verkoopcijfers, didactische programma’s van magere kwaliteit op. Ik kom daar later nog op terug.
+
+## Deprofessionalisering
+
+Nu we de onderwijstoepassingen als een kleurkaart voor ons hebben liggen, ontkomen we niet aan de vraag wat de elektronische ontwikkelingen ons gaan brengen.
+
+‘De geneeskunde zal volledig deprofessionaliseren’, stelt Maxmen<sup>24</sup>, hetgeen zou betekenen dat de computer in de toekomst de medische professie — het goed georganiseerde beroep van de arts die een speciale competentie claimt en de exclusieve bevoegdheid heeft om een bepaald soort werk uit te oefenen — zal aantasten. Maxmen spreekt van het ‘post-artstijdperk’ waar we in zullen geraken. In dat tijdperk zal de arts hebben plaatsgemaakt voor de ‘medic’, vooral getraind in het omgaan met mensen — een soort ‘bonhomme’ — omdat de computer toch de technische en intellectuele vaardigheden die nodig zijn voor de patiëntenzorg overneemt, met alle consequenties voor de opleiding tot arts van dien.
+
+Een soortgelijke verrassing heeft Evans in petto voor de onderwijskundigen<sup>25</sup>, die, hoewel minder geprofessionaliseerd, in de toekomst ook het nakijken krijgen. De redenering van Evans is minder doorzichtig dan die van Maxmen. Hij hoont de onderwijsresearch in lichte mate. Wat een der belangrijkste wetenschappen had moeten zijn, lijkt bij nadere beschouwing nergens toe te leiden, zo stelt hij, want tot op heden weten we nog steeds niet wat de beste onderwijsmethode is. Derhalve neemt de computer het werk over, aangezien dit apparaat de weinige belangrijke onderwijskundige principes die effectief blijken: snelle ‘feed-back’, directe dialoog, laten zien wat de consequenties van beslissingen zijn, etc., kan toepassen.
+
+Het ziet er volgens deze profeten van de technologie naar uit dat zowel de arts als de onderwijsspecialist het slachtoffer zal worden van de elektronica, die usurpator. Maar zover is het nog niet. We hebben nog even de tijd om eens wat meer naar de inhoud van enkele programma’s — de nieuwe sterren om op aan te sturen — te kijken.
+
+## Educatie of ‘edutainment’?
+
+In het tijdschrift Science stond onlangs een artikeltje over computers en het onderwijs<sup>26</sup>. De conclusies van dat artikel zijn niet mals; enkele belangrijke opmerkingen: Docenten en soft-wareproducenten zeggen volmondig ja tegen de ontwikkeling van computers in het onderwijs, maar de problemen rond de rechtvaardiging en de kwaliteit van de programma’s zijn nog niet onopgelost. Van de onderwijsprogramma’s komt 80% op de markt zonder op zijn onderwijskundige merites te zijn beoordeeld (er sluipen ook gemakkelijk fouten in deze programma’s, zoals uit het eerder geciteerde spellingsvoorbeeld blijkt). Veel programma’s zijn te kwalificeren als ‘edutainments’: computerspelletjes met velerlei toeters en bellen waarvoor volkomen ten onrechte onderwijskundige waarde wordt geclaimd. En Ernst Anastatia van de Education Testing Service van Princeton, New Yersey zegt: ‘Deze beweging wordt vooral gedreven door zakelijke belangen en nauwelijks of niet door onderwijskundige motieven’. Tegengas tegen de grote euforie hebben ook Aalders en Kunstman in ons land gegeven na hun ervaringen met computerondersteund onderwijs in het basisonderwijs<sup>27</sup>.
+
+Is hiermee het computerondersteund onderwijs veroordeeld? We dienen deze evaluatie met enige voorzichtigheid te hanteren; immers, industrie en onderwijs zijn in ons land wellicht minder sterk verstrengeld, hoewel ook onze minister geen tegenstander van zo’n verstrengeling is, die zijns inziens mogelijk besparingen oplevert. De Amerikaanse kritiek duidt op het gevaar van een steeds meer op de achtergrond rakende onderwijskundige beoordeling. Een nadere beschouwing van onderzoek naar zorgvuldig geconstrueerde programma’s die daadwerkelijk worden gebruikt in opleidingen geeft een iets genuanceerder beeld. Uit een zeer uitgebreid overzicht van onderzoekingen van Kulik c.s. blijkt dat we wat dit betreft onderscheid moeten maken tussen het lager, het middelbaar en het hoger onderwijs<sup>28</sup>: leerresultaten bleken wel te kunnen worden aangetoond voor het lager onderwijs, maar voor de latere fasen in het onderwijs houden de onderzoekers een slag om de arm door te stellen dat computerondersteund onderwijs niet als de mindere behoeft te worden gezien indien men de daardoor behaalde leerresultaten vergelijkt met die van andere instructiemethoden; met computerondersteund onderwijs blijken bepaalde onderdelen wel sneller te kunnen worden geleerd.
+
+Hoe staan de zaken er bij het medisch onderwijs voor? Wellicht dat de algemene conclusies van Kulik van toepassing zijn op ‘practice drill’ en dialogen, maar met betrekking tot de toepassingen van de simulaties en expertsystemen zijn de verwachtingen in het medisch onderwijs hoger gestemd. Bij de simulaties — we doelen nu vooral op de verbale simulaties — is er echter iets opmerkelijks aan de hand. Met de computer en computersimulaties is eigenlijk niets nieuws geïntroduceerd: de computersimulaties zijn voor het merendeel de bekende schriftelijke simulaties in een elektronische uitvoering.
+
+Uit eigen onderzoek is ons echter gebleken dat de betrouwbaarheids- en validiteitsscores door deze computerisatie niet veranderen<sup>29</sup>. Er is dan ook alle reden om de wetenschappelijke discussie over de beoordeling van de waarde van deze computermodellen voort te zetten, hoewel dat op bepaalde momenten voor sommigen misschien erg ongelegen komt.
+
+Hoe is de stand van zaken dan bij de verbale simulatiemodellen? Wij hebben moeten constateren dat deze modellen wel een mate van validiteit hebben. Het sterkst blijkt dit als ze worden vergeleken met ‘multiple choice’-vragen. Het blijkt dat dergelijke simulatiemodellen andere vaardigheden vereisen dan pure feitenkennis; wat ze werkelijk waard zijn weten we echter ook niet precies, omdat we nog steeds te weinig weten wat medisch probleemoplossen nu precies is en welke factoren daarbij van belang zijn. In een later onderzoek<sup>30</sup>, waarbij deze simulaties zeer uitvoerig op hun waarde voor examens zijn getest, bleek dat de verbale simulatiemethode vergeleken met andere methoden als ‘multiple choice’ en andere simulatievormen qua validiteit bepaald niet bovenaan staat, ondanks allerlei psychometrische exercities om de validiteit ervan te verbeteren; voor de betrokken onderzoekers is dit een reden geweest om deze vorm van simulatie uit de examenpakketten te verwijderen.
+
+Conclusie: deze eenvoudige simulaties — in Nederland te computeriseren met het auteurssysteem POP — bieden waarschijnlijk een mogelijkheid om jongerejaars studenten met gegevens te laten oefenen. Willen deze modellen echter aantoonbaar een aanvulling geven op de andere onderwijsmogelijkheden en op de bestaande examens, dan zal er onderzoek moeten worden gedaan in de richting van de theorie van het oplossen van medische problemen en in de richting van de constructie van meer complexe (valide) simulatiemodellen om deze processen verantwoord te oefenen. Dat daarvoor nog heel wat water door de Rijn zal moeten gaan bleek ons bij de constructie van zo’n simulatie, een interactieve patiëntensimulatie<sup>29</sup>: we staan pas aan het begin van de ontwikkeling.
+
+Ook ten aanzien van de constructie van expertsystemen zijn opmerkingen van deze strekking te maken. Daarbij komt dat het kwaliteitsprobleem daar extra gecompliceerd is, omdat het programma een adviserende functie moet krijgen en hoe dan ook een beetje het diagnostische en therapeutische proces van de arts zal overnemen. We stuiten in dit geval onontkoombaar op de vraag welke kennis en theorieën we nu hebben over het medisch handelen en over welke mogelijkheden we beschikken om daar een computermodel voor te ontwikkelen. Van Bemmel hierover<sup>31</sup>:
+
+>> Dit hangt samen met een algemene regel in de informatica dat we slechts dan een systeem zinvol en succesvol kunnen ontwikkelen wanneer er voldoende kennis en ervaring over dat systeem aanwezig is. En hier zien we een parallel met de kennis en ervaring die in het brein van de arts aanwezig is: alleen wanneer we in de computer voldoende ervaring (in de vorm van een goed gedefinieerde database van betrouwbare patiëntengegevens) en kennis (in de vorm van een algoritme, model of programma) kunnen ontwikkelen, zijn we ook in staat de computer te gebruiken voor diagnostiek en therapie. In de regel is het echter uitgesloten een dergelijk algoritme voldoende betrouwbaar te ontwikkelen, omdat het ons vaak aan die kennis en ervaring ontbreekt, zodat we de computer daarvoor dan ook niet kunnen programmeren. Dit hangt in feite samen met een probleem dat eigen is aan de geneeskunde: slechts zelden kunnen we een pathologisch probleem zodanig generaliseren dat we dit algemene model van toepassing kunnen laten zijn op de individuele patiënt. Dit laatste hangt onder meer samen met de biologische variabiliteit, een eigenschap van alle levensprocessen.
+
+Ik denk dat deze opmerking moet worden aangevuld met de vraag wat nu eigenlijk expertise is. Uit het al enkele malen aangehaalde onderzoek dat wij hebben verricht naar de werkwijze van huisarts en internist<sup>29</sup> bleek dat er een bijzonder grote variatie bestaat in de wijze waarop artsen in hun diagnostiek en beleid te werk kunnen gaan. Ten aanzien van deze conclusies dient echter een voorbehoud te worden gemaakt, omdat ze geen rekening houden met niet-observeerbare elementen in de besluitvorming, kortom, elementen en factoren die meestal buiten een empirische waarneming blijven. Ik zeg: er kan nu méér bij, zonder dat ik met feiten kan staven dat de geconstateerde variaties alleen maar groter zullen zijn dan wij hebben kunnen aantonen als met deze factoren wél rekening zou worden gehouden. En wat dan nog? Is dit dan niet een mooi antwoord uit het ongerijmde op de biologische variabiliteit! Het is wel opvallend dat de meeste modellen vooral zijn berekend op redelijk eenduidige medische problemen. Het is maar de vraag of andersoortige problemen zich ook in computeralgoritmen en heuristieken laten programmeren.
+
+De voorspelde deprofessionalisering van arts en onderwijsspecialist zal nog wel even op zich laten wachten, mits we de beperkingen en de grote wetenschappelijke problemen die het gebruik van de computer schept in het oog blijven houden en blijven aanpakken. Daaraan zal véél aandacht moeten worden gegeven, met alle nadelen dat er op korte termijn wellicht weinig grootse resultaten te melden zullen zijn, niet in de laatste plaats door de bepaald niet overdadige steun die voor dergelijk onderzoek beschikbaar wordt gesteld in het kader van de voorwaardelijk financiering.
+
+## Literatuur
+
+1. Megarry J, Walker DRF, Nisbet S, Hoyle (eds). World Yearbook of Education 1982/1983. Computers and education. New York: Kogan Page/London: Nichols Publishing Company, 1983.
+
+2. Marcuse H. One-dimensional man. Boston: Beacon Press, 1964.
+
+3. Moreno JL. Who shall survive? Beacon NY: Beacon House, 1953.
+
+4. Bemmel JH van. Inleiding medische informatica. Utrecht: Bohn, Scheltema & Holkema, 1981.
+
+5. Jansen WP. Onderwijs en computer. Den Bosch: Malmberg, 1983.
+
+6. Gulmans J. Computerondersteund begripsleren in een paramedisch curriculum. TH Twente, 1985.
+
+7. Moonen J, Gastkemper F. Onderwijskundige informatie voor het hoger onderwijs; computergestuurd onderwijs. Utrecht: Het Spectrum, 1983 (Aula pocket 811).
+
+8. Reuvers HLM. SAMGOS: een computerondersteund klinisch onderwijsprogramma. In: Klauw CF van der, Timmermans ALJ. Computers in het medisch onderwijs. Muiderberg; Coutinho, 1984.
+
+9. Annual Report 1982 National Board of Medical Examiners. Philadelphia, 1983.
+
+10. Kulberg BJ. Examenprogramma’s op TRS-80 model III. Hoofdafdeling Inwendige Geneeskunde, afdeling Onderwijs, Rijksuniversiteit Leiden, 1982.
+
+11. Bos LW. Toetsen met de computer. In: Klauw CF van der, Timmermans ALJ. Computers in het medisch onderwijs. Muiderberg: Coutinho, 1984.
+
+12. Min FBM. Computersimulatie en wiskundige modellen in het medisch onderwijs. Proefschrift Rijksuniversiteit Limburg, 1982.
+
+13. Beijer HJM, Holtgrefe HJG, Woerlee M. Human: Een computermodel van het menselijk lichaam in gezonde toestand en therapie; ontwikkeld door Dr. Tom G. Coleman, University of Missisipi. Exp Lab Perifere Circulatie AZU en Theoretische Biologie Rijksuniversiteit Utrecht, 1984.
+
+14. Es JC van, Gerritsma JGM, Koopman J, Smal JA. Simulatie van patiënten in het onderwijs. Utrecht: Bohn, Scheltema & Holkema.
+
+15. Bemmel JH van, Hasman A, Sollet PCGM, Veth AFL. Training in medical informatics. Computers and Biomedical Research 1983; 16.
+
+16. Hayes-Roth F,, Waterman D, Lenat D. Building expert systems. Addison-Wesley Publishing Company, 1983.
+
+17. Raphael B. Kunstmatige intelligentie. In: De informatiemaatschappij: de gevolgen van de electronische revolutie. Maastricht: Natuur en Techniek, 1983.
+
+18. Skinner BF. Teaching machines from the experimental study of learning care devices which arrange optimal conditions for self instruction. Science 1958, 128.
+
+19. Verbeek HA. Patiëntensimulatie met computers: een software pakket voor de constructie van ‘computerpatiënten’. In: Klauw CF van der, Timmermans ALJ. Computers in het medisch onderwijs. Muiderberg: Coutinho, 1984.
+
+20. Laagland EF, Bosch AR, Mwart LRC de. TAIGA, een aan de THT ontwikkeld systeem voor computer ondersteund onderwijs (COO). THT Onderwijskundig Centrum CDO/ AVC, Bulletin 24, 1984.
+
+21. Timmermans ALJ. Computerpatiënten in het medisch onderwijs. Medisch Contact 1983; 38: 625-7.
+
+22. Timmermans ALJ. Simulaties maken met CALOP. In: Klauw CF van der, Timmermans ALJ. Computers in het medisch onderwijs. Muiderberg: Coutinho, 1984.
+
+23. Immink W, Witteveen C. TOPAZ, een minicomputer CAI-systeem en een toepassing van het statistiekonderwijs.
+
+24. Maxmen J. The post-physician era: medicine in the 21st century. New York; Wiley, 1976.
+
+25. Evans Chr. The Micro Millennium. New York: Washington Square Press, 1979.
+
+26. Will homecomputers transform schools? Science 1984, 225.
+
+27. Aalders G, Kunstman H. COO (g) een stap vooruit? Computers op school 2 januari 1985.
+
+28. Kulik JA, Kulik Chen-Lin C, Cohen PA. Effectiveness of computer-based college teaching: a meta-analysis of findings. Review of Educational Research 1980, 50.
+
+29. Gerritsma JGM, Smal JA. De werkwijze van huisarts en internist; een vergelijkend onderzoek met behulp van interactieve patiëntensimulatie. Proefschrift. Utrecht: Bunge, 1982.
+
+30. Maatsch J, Munger BS, Podgorny G. The emergency medicine specialty certification examination: a review of development and validation. In: Rund D, Wollcott B. Emergency medicine annual. New York: Appleton-Century-Crofts, 1982.
+
+31. Bemmel JH van. Mensen, communicatie en computers in de geneeskunde. Medisch Contact 1984; 39: 1487-92.
