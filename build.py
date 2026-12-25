@@ -496,3 +496,20 @@ for f in OUT.rglob('*.html'):
         return f'{attr}="{pre}{target}"'
     s = re.sub(r'(href|src)="(/[^"]*)"', fix, s)
     f.write_text(s, encoding='utf-8')
+
+# ---------- versienummer achter css/js, zodat browsers na een wijziging de nieuwe versie laden (BG-86) ----------
+import hashlib
+_ver = {}
+def _v(name):
+    if name not in _ver:
+        p = OUT / 'assets' / name
+        _ver[name] = hashlib.sha1(p.read_bytes()).hexdigest()[:8] if p.exists() else None
+    return _ver[name]
+for f in OUT.rglob('*.html'):
+    s = f.read_text(encoding='utf-8')
+    def addv(m):
+        v = _v(m.group(3))
+        return m.group(0) if not v else f'{m.group(1)}="{m.group(2)}{m.group(3)}?v={v}"'
+    s2 = re.sub(r'(href|src)="([^"?]*assets/)([\w.-]+\.(?:css|js))"', addv, s)
+    if s2 != s:
+        f.write_text(s2, encoding='utf-8')
