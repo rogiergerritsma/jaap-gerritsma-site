@@ -3,12 +3,12 @@
 .tijdlijn .titels li { display: block; padding: .1rem 0; }
 .tijdlijn .titels li::before, .tijdlijn .titels li::after { display: none; }
 .colofon { max-width: 44rem; margin: 0; font-size: .95rem; line-height: 1.5; color: var(--inkt-zacht); }
-.dingen { max-width: var(--breed); margin: 5rem auto 0; }
+.dingen { max-width: var(--maat); margin: 5rem 0 0; }
 .dingen dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.5rem; margin: 0; }
 .dingen dl > div { border-top: 1px solid var(--groen); padding-top: 1rem; }
 .dingen dt { font-size: 1.5rem; line-height: 1.25; margin-bottom: .6rem; }
 .dingen dd { margin: 0; color: var(--inkt-zacht); font-size: 1.05rem; line-height: 1.5; }
-.beeld { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 5rem 0 0; background: var(--groen-donker); color: var(--papier); align-items: center; }
+.beeld { max-width: var(--maat); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 5rem 0 0; background: var(--groen-donker); color: var(--papier); align-items: center; }
 .beeld a { display: block; }
 .beeld img { display: block; width: 100%; height: auto; }
 .beeld figcaption { padding: 2rem 2.5rem; }
@@ -16,5 +16,5 @@
 .beeld p { margin: 0 0 1rem; } .beeld p:last-child { margin: 0; }
 @media (max-width: 760px) {
   .dingen dl { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
-  .beeld { grid-template-columns: minmax(0, 1fr); margin-inline: -1.25rem; } .beeld figcaption { padding: 1.5rem 1.25rem 1.8rem; }
+  .beeld { grid-template-columns: minmax(0, 1fr); margin-inline: -1.25rem; max-width: none; } .beeld figcaption { padding: 1.5rem 1.25rem 1.8rem; }
 }
