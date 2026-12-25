@@ -114,8 +114,8 @@ main { max-width: var(--breed); margin: 0 auto; padding: 0 1.25rem 4rem; }
 }
 
 /* lopende tekst */
-.tekst { max-width: var(--maat); margin: 0 auto; }
-.titel { max-width: var(--maat); margin: 3.5rem auto 2.25rem; }
+.tekst { max-width: var(--maat); margin: 0; }
+.titel { max-width: var(--maat); margin: 3.5rem 0 2.25rem; }
 .titel h1 {
   font-size: clamp(2.1rem, 5.5vw, 3.1rem); line-height: 1.08; font-weight: 450;
   letter-spacing: -.012em; margin: .7rem 0 0; text-wrap: balance;
@@ -130,7 +130,7 @@ main { max-width: var(--breed); margin: 0 auto; padding: 0 1.25rem 4rem; }
   color: var(--inkt-zacht);
 }
 .tekst blockquote p { margin: 0 0 .5em; }
-.tekst hr { border: 0; border-top: 1px solid var(--lijn); margin: 2.5rem auto; width: 40%; }
+.tekst hr { border: 0; border-top: 1px solid var(--lijn); margin: 2.5rem 0; width: 40%; }
 .tekst ul, .tekst ol { padding-left: 1.3rem; }
 .tekst figure { margin: 2rem 0; }
 .tekst figure img { display: block; margin: 0 auto; }
@@ -182,14 +182,14 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .jaar { margin-top: 3rem; }
 
 /* reacties en buren */
-.reacties { max-width: var(--maat); margin: 3.5rem auto 0; padding-top: 1.5rem; border-top: 1px solid var(--lijn); }
+.reacties { max-width: var(--maat); margin: 3.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--lijn); }
 .reacties h2 { font-size: 1.3rem; font-weight: 550; }
 .reacties ol { list-style: none; padding: 0; }
 .reacties li { margin-bottom: 1.8rem; font-size: 1.05rem; }
 .reactie-kop { color: var(--inkt-zacht); font-size: .95rem; margin-bottom: .3rem; }
 .reacties p { margin: 0 0 .6em; }
 .buren {
-  max-width: var(--maat); margin: 4rem auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+  max-width: var(--maat); margin: 4rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
   border-top: 1px solid var(--lijn); padding-top: 1.5rem;
 }
 .buren a { text-decoration: none; color: var(--inkt); line-height: 1.3; }
@@ -213,7 +213,7 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 }
 
 /* lijsten in dezelfde kolom als de lopende tekst */
-.jaar, .blok.smal { max-width: var(--maat); margin-left: auto; margin-right: auto; }
+.jaar, .blok.smal { max-width: var(--maat); margin-left: 0; margin-right: 0; }
 .blok.smal .sectie, .jaar .sectie { border-bottom: 1px solid var(--lijn); }
 .omslag img { object-fit: contain; }
 .omslag-leeg {
@@ -236,7 +236,7 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .boek-pbl table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 1.5rem 0; display: block; overflow-x: auto; }
 .boek-pbl td, .boek-pbl th { border: 1px solid var(--lijn); padding: .45rem .6rem; vertical-align: top; }
 .boek-pbl img { display: block; margin: 1.5rem auto; background: #fff; padding: .6rem; border: 1px solid var(--lijn); }
-.toc-blok { max-width: var(--maat); margin: 2rem auto 0; }
+.toc-blok { max-width: var(--maat); margin: 2rem 0 0; }
 .toc-blok summary { cursor: pointer; padding: .6rem 0; }
 .colofon .rol { margin-top: .9rem; padding-top: .8rem; border-top: 1px solid var(--lijn); font-style: italic; color: var(--inkt-zacht); }
 
@@ -256,7 +256,7 @@ audio { width: 100%; margin: .5rem 0 1rem; }
 .columns-tijdlijn h3 a:hover { color: var(--groen); }
 
 /* kruimelpad (BG-78) */
-.kruimel { max-width: var(--maat); margin: 2rem auto -2rem; }
+.kruimel { max-width: var(--maat); margin: 2rem 0 -2rem; }
 .kruimel ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem .5rem;
   font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .72rem; letter-spacing: .06em; color: var(--inkt-zacht); }
 .kruimel li + li::before { content: "›"; margin-right: .5rem; color: var(--lijn-donker, #9a9488); }
